@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Poppins, Inter } from "next/font/google";
 import "../globals.css";
 
@@ -27,6 +28,7 @@ export default function AdminLayout({
     <html lang="ro" className={`${poppins.variable} ${inter.variable}`}>
       <body className="min-h-screen bg-[var(--color-background)] text-[var(--color-text)] antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
