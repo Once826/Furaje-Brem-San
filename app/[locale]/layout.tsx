@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Poppins, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -35,7 +36,7 @@ export async function generateMetadata({
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      default: `${dict.home.heroTitle} | ${SITE_NAME}`,
+      default: `${dict.home.metaTitle} | ${SITE_NAME}`,
       template: `%s | ${SITE_NAME}`,
     },
     description: dict.home.heroSubtitle,
@@ -45,7 +46,7 @@ export async function generateMetadata({
       siteName: SITE_NAME,
       locale: OG_LOCALE[locale],
       url: `${SITE_URL}/${locale}`,
-      title: dict.home.heroTitle,
+      title: dict.home.metaTitle,
       description: dict.home.heroSubtitle,
     },
     icons: { icon: "/favicon.ico" },
@@ -98,6 +99,7 @@ export default async function LocaleLayout({
         <main className="flex-1">{children}</main>
         <Footer locale={locale} dict={dict} />
         <CookieConsentBanner locale={locale} dict={dict} />
+        <Analytics />
       </body>
     </html>
   );

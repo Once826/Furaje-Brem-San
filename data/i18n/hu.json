@@ -5,7 +5,8 @@
     "about": "Rólunk",
     "distributor": "Legyen Viszonteladó",
     "contact": "Kapcsolat",
-    "ctaOffer": "B2B Ajánlatkérés"
+    "ctaOffer": "Ajánlatkérés",
+    "menuToggle": "Menü"
   },
   "languageSwitcher": {
     "label": "Nyelv"
@@ -16,6 +17,7 @@
   },
   "home": {
     "heroTitle": "Takarmányok és Táplálkozási Koncentrátumok Viszonteladóknak és Gazdaságoknak",
+    "metaTitle": "Takarmányok Viszonteladóknak és Gazdaságoknak",
     "heroSubtitle": "Állandó minőség, szakmai tanácsadás és kedvező forgalmazási feltételek országos szinten.",
     "heroCtaPrimary": "Viszonteladói Ajánlatot Kérek",
     "heroCtaSecondary": "Katalógus Megtekintése",
@@ -155,7 +157,7 @@
       "sections": [
         {
           "heading": "1. A weboldal célja",
-          "body": "Ez a weboldal kizárólag tájékoztató jellegű, a FURAJE BREM SAN SRL (\"Társaság\") termékkínálatának bemutatására szolgál, viszonteladók, forgalmazók és gazdaságok számára, kereskedelmi együttműködés (B2B) céljából."
+          "body": "Ez a weboldal kizárólag tájékoztató jellegű, a FURAJE BREM SAN SRL (\"Társaság\") termékkínálatának bemutatására szolgál, viszonteladók, forgalmazók és gazdaságok számára, kereskedelmi együttműködés céljából."
         },
         {
           "heading": "2. Nincs online rendelés vagy fizetés",

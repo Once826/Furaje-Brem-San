@@ -5,7 +5,8 @@
     "about": "Despre Noi",
     "distributor": "Devino Distribuitor",
     "contact": "Contact",
-    "ctaOffer": "Cere Ofertă B2B"
+    "ctaOffer": "Cere Ofertă",
+    "menuToggle": "Meniu"
   },
   "languageSwitcher": {
     "label": "Limbă"
@@ -16,6 +17,7 @@
   },
   "home": {
     "heroTitle": "Furaje și Concentrate Nutriționale pentru Revânzători și Ferme",
+    "metaTitle": "Furaje și Concentrate pentru Distribuitori",
     "heroSubtitle": "Calitate constantă, recomandări tehnice de specialitate și condiții avantajoase de distribuție la nivel național.",
     "heroCtaPrimary": "Solicită Ofertă Distribuitor",
     "heroCtaSecondary": "Vezi Catalogul",
@@ -155,7 +157,7 @@
       "sections": [
         {
           "heading": "1. Obiectul site-ului",
-          "body": "Acest site are rol strict informativ și de prezentare a gamei de produse comercializate de FURAJE BREM SAN SRL (\"Compania\"), fiind adresat distribuitorilor, revânzătorilor și fermelor interesate de o colaborare comercială (B2B)."
+          "body": "Acest site are rol strict informativ și de prezentare a gamei de produse comercializate de FURAJE BREM SAN SRL (\"Compania\"), fiind adresat distribuitorilor, revânzătorilor și fermelor interesate de o colaborare comercială."
         },
         {
           "heading": "2. Fără comenzi sau plăți online",

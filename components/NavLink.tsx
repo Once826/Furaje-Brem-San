@@ -6,9 +6,11 @@ import { usePathname } from "next/navigation";
 export default function NavLink({
   href,
   children,
+  className = "",
 }: {
   href: string;
   children: React.ReactNode;
+  className?: string;
 }) {
   const pathname = usePathname();
   const isActive = pathname === href;
@@ -20,7 +22,7 @@ export default function NavLink({
         isActive
           ? "border-[var(--color-primary)] text-[var(--color-secondary)]"
           : "border-transparent text-[var(--color-background)] hover:text-[var(--color-secondary)]"
-      }`}
+      } ${className}`}
     >
       {children}
     </Link>

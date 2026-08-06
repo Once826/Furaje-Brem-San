@@ -51,7 +51,7 @@ export default async function HomePage({
             </div>
           </div>
           <div className="relative h-72 overflow-hidden rounded-2xl shadow-lg sm:h-96">
-            <HeroCarousel />
+            <HeroCarousel locale={locale} />
           </div>
         </div>
       </section>
