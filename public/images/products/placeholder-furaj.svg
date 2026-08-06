@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#33691e"/>
+  <rect x="20" y="20" width="600" height="440" fill="none" stroke="#c5e1a5" stroke-width="4"/>
+  <text x="320" y="230" font-family="Arial, sans-serif" font-size="42" fill="#ffffff" text-anchor="middle">Furaje Brem</text>
+  <text x="320" y="280" font-family="Arial, sans-serif" font-size="28" fill="#f1f8e9" text-anchor="middle">Furaj</text>
+</svg>

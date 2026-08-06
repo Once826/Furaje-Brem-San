@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Kezdőlap",
+    "products": "Termékkínálat",
+    "about": "Rólunk",
+    "distributor": "Legyen Viszonteladó",
+    "contact": "Kapcsolat",
+    "ctaOffer": "B2B Ajánlatkérés"
+  },
+  "languageSwitcher": {
+    "label": "Nyelv"
+  },
+  "search": {
+    "placeholder": "Termékek keresése...",
+    "noResults": "Nincs találat."
+  },
+  "home": {
+    "heroTitle": "Takarmányok és Táplálkozási Koncentrátumok Viszonteladóknak és Gazdaságoknak",
+    "heroSubtitle": "Állandó minőség, szakmai tanácsadás és kedvező forgalmazási feltételek országos szinten.",
+    "heroCtaPrimary": "Viszonteladói Ajánlatot Kérek",
+    "heroCtaSecondary": "Katalógus Megtekintése",
+    "aboutTitle": "Rólunk",
+    "aboutBody": "A Furaje Brem takarmányokat, koncentrátumokat, premixeket, szója- és napraforgódarát, valamint takarmánymeszet forgalmaz, stabil partnerként viszonteladók, értékesítési pontok és gazdaságok számára az ország egész területén. Kiemelt figyelmet fordítunk a termékek állandó minőségére, a folyamatos készletre és a fajtánként, korcsoportonként testre szabott ajánlásokra.",
+    "values": {
+      "quality": {
+        "title": "100%-ban Garantált Minőség",
+        "desc": "Szabványosított, folyamatosan ellenőrzött receptúrák a kiszámítható gazdasági eredményekért."
+      },
+      "consulting": {
+        "title": "Táplálkozási Tanácsadás",
+        "desc": "Szakmai ajánlások az állatfajtához, korhoz és termelési célokhoz igazítva."
+      },
+      "delivery": {
+        "title": "Szállítás & Stabil Készlet",
+        "desc": "Folyamatos elérhetőség és gyors szállítás a forgalmazási és kiskereskedelmi partnerek számára."
+      }
+    },
+    "featuredTitle": "Ajánlott termékek",
+    "featuredSeeAll": "Összes termék megtekintése",
+    "partnersTitle": "Partnereink",
+    "contactTitle": "Együttműködés viszonteladóknak",
+    "contactBody": "Nyitottak vagyunk együttműködésre viszonteladókkal és értékesítési pontokkal az ország egész területén. Ajánlatokért, árakért és szállítási feltételekért keressen minket:",
+    "contactEmail": "anitabrem22@gmail.com",
+    "contactPhone": "+40 725 541 404",
+    "contactAddress": "Foieni, Satu Mare, Románia",
+    "contactAddressMapUrl": "https://maps.app.goo.gl/irYQXTstbnrhwyVZ9"
+  },
+  "distributor": {
+    "title": "Legyen Viszonteladó / B2B Partner",
+    "subtitle": "Töltse ki az alábbi űrlapot, és csapatunk személyre szabott ár- és szállítási ajánlattal keresi meg Önt.",
+    "fields": {
+      "name": "Név",
+      "company": "Cégnév / Adószám",
+      "county": "Megye / Település",
+      "phone": "Telefonszám",
+      "email": "Email Cím",
+      "message": "Üzenet / Becsült Mennyiség"
+    },
+    "gdprLabel": "Hozzájárulok a személyes adatok kezeléséhez, az",
+    "gdprLinkLabel": "Adatvédelmi Szabályzat",
+    "submit": "Kérés Elküldése",
+    "submitNote": "A küldés befejezéséhez megnyílik az Ön email alkalmazása."
+  },
+  "products": {
+    "title": "Termékeink",
+    "subtitle": "Szűrje a termékeket kategória, célállat, csomagolás vagy márka szerint.",
+    "filters": {
+      "category": "Kategória",
+      "animal": "Célállat",
+      "packageSize": "Csomagolás",
+      "brand": "Márka",
+      "all": "Összes",
+      "reset": "Szűrők törlése"
+    },
+    "chips": {
+      "all": "Összes",
+      "porci-scroafe": "Sertés",
+      "pasari": "Baromfi",
+      "vaci": "Tehén",
+      "iepuri": "Nyúl"
+    },
+    "packagingLabel": "Elérhető",
+    "noResults": "Nem található termék a kiválasztott szűrőkkel.",
+    "quote": {
+      "button": "Árajánlatot Kérek",
+      "modalTitle": "Árajánlat Kérése",
+      "fields": {
+        "name": "Név",
+        "company": "Cégnév",
+        "phone": "Telefonszám",
+        "email": "Email Cím",
+        "quantity": "Becsült Mennyiség"
+      },
+      "submit": "Kérés Elküldése",
+      "close": "Bezárás"
+    }
+  },
+  "productDetail": {
+    "back": "Vissza a termékekhez",
+    "brand": "Márka",
+    "category": "Kategória",
+    "packageSize": "Elérhető csomagolás",
+    "animals": "Célállat",
+    "description": "Leírás",
+    "notFound": "A termék nem található."
+  },
+  "categories": {
+    "concentrat": "Koncentrátum",
+    "furaj": "Takarmány",
+    "premix": "Premix",
+    "srot": "Dara",
+    "calciu-furajer": "Takarmány Kálcium"
+  },
+  "animals": {
+    "pasari": "Baromfi",
+    "porci-scroafe": "Sertés / Koca",
+    "vitei": "Borjú",
+    "vaci": "Tehén",
+    "oi": "Juh",
+    "miei": "Bárány",
+    "iepuri": "Nyúl",
+    "protectie-sanatate": "Egészségvédelem"
+  },
+  "footer": {
+    "rights": "Minden jog fenntartva.",
+    "company": {
+      "name": "FURAJE BREM SAN SRL",
+      "cui": "Adószám: RO36097150",
+      "regCom": "Cégjegyzékszám: J2016000489307",
+      "address": "Székhely: Foieni 517, Satu Mare, Románia",
+      "ansvsa": "ANSVSA állat-egészségügyi engedély szám: [kiegészítendő]"
+    },
+    "legal": {
+      "title": "Jogi Információk",
+      "terms": "Felhasználási Feltételek",
+      "privacy": "Adatvédelmi Szabályzat (GDPR)",
+      "cookies": "Cookie Szabályzat"
+    },
+    "anpc": {
+      "title": "Vitarendezés",
+      "sal": "Alternatív Vitarendezés (SAL)",
+      "sol": "Online Vitarendezés (SOL)"
+    }
+  },
+  "cookieConsent": {
+    "message": "Cookie-kat használunk a weboldal megfelelő működése és a forgalom elemzése érdekében. Ön kiválaszthatja, mely kategóriákat fogadja el.",
+    "acceptAll": "Összes Elfogadása",
+    "rejectOptional": "Opcionálisak Elutasítása",
+    "privacyLinkLabel": "Cookie Szabályzat"
+  },
+  "legal": {
+    "terms": {
+      "title": "Felhasználási Feltételek",
+      "updated": "Utolsó frissítés",
+      "sections": [
+        {
+          "heading": "1. A weboldal célja",
+          "body": "Ez a weboldal kizárólag tájékoztató jellegű, a FURAJE BREM SAN SRL (\"Társaság\") termékkínálatának bemutatására szolgál, viszonteladók, forgalmazók és gazdaságok számára, kereskedelmi együttműködés (B2B) céljából."
+        },
+        {
+          "heading": "2. Nincs online rendelés vagy fizetés",
+          "body": "A weboldal nem teszi lehetővé online rendelés leadását, fizetést vagy közvetlen kereskedelmi tranzakciók lebonyolítását. A kapcsolatfelvételi és ajánlatkérő űrlapok kizárólag egy kereskedelmi megbeszélés kezdeményezésére szolgálnak. Minden rendelés, szállítás, ár vagy szerződéses viszony kizárólag a FURAJE BREM SAN SRL és a szerződő partner között külön aláírt kereskedelmi szerződések alapján jön létre."
+        },
+        {
+          "heading": "3. A weboldal tartalma",
+          "body": "A termékekre vonatkozó információk (leírások, csomagolás, képek) tájékoztató jellegűek, és előzetes értesítés nélkül változhatnak. A Társaság ésszerű erőfeszítéseket tesz az információk pontosságának biztosítására, de nem garantálja a lényegi hibák teljes hiányát."
+        },
+        {
+          "heading": "4. Szellemi tulajdon",
+          "body": "A weboldal tartalma (szövegek, képek, márka, logó) a FURAJE BREM SAN SRL vagy partnerei tulajdonát képezi, és előzetes írásbeli hozzájárulás nélkül nem sokszorosítható."
+        },
+        {
+          "heading": "5. Kapcsolat",
+          "body": "A jelen feltételekkel kapcsolatos bármely kérdés esetén keressen minket az anitabrem22@gmail.com címen."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Adatvédelmi Szabályzat (GDPR)",
+      "updated": "Utolsó frissítés",
+      "sections": [
+        {
+          "heading": "1. Adatkezelő",
+          "body": "A weboldalon keresztül gyűjtött személyes adatok kezelője a FURAJE BREM SAN SRL, adószám RO36097150, cégjegyzékszám J2016000489307, székhely Foieni 517, Satu Mare, Románia. Adataival kapcsolatos bármely kérés esetén keressen minket az anitabrem22@gmail.com címen."
+        },
+        {
+          "heading": "2. Milyen adatokat gyűjtünk",
+          "body": "Az Ön által önkéntesen megadott adatokat gyűjtjük a weboldal űrlapjain keresztül (név, cégnév/adószám, megye/település, telefonszám, email, üzenet), valamint a weboldal működéséhez szükséges minimális technikai adatokat (pl. cookie-preferenciák)."
+        },
+        {
+          "heading": "3. Az adatkezelés célja",
+          "body": "Az adatokat kizárólag az Ön ajánlatkérési, együttműködési vagy kereskedelmi tájékoztatás iránti kéréseinek megválaszolására és az ezekkel kapcsolatos további kommunikációra használjuk fel."
+        },
+        {
+          "heading": "4. Jogalap",
+          "body": "Az adatkezelés az Ön kifejezett hozzájárulásán alapul, amelyet az űrlapok elküldésekor ad meg, az (EU) 2016/679 Rendeletnek (GDPR) megfelelően."
+        },
+        {
+          "heading": "5. Tárolás időtartama",
+          "body": "Az adatokat a kereskedelmi megbeszéléshez szükséges ideig, azt követően pedig a vonatkozó jogi kötelezettségeknek megfelelően őrizzük meg."
+        },
+        {
+          "heading": "6. Az Ön jogai",
+          "body": "Önt megilleti a hozzáférés, helyesbítés, törlés, az adatkezelés korlátozása, az adathordozhatóság és a tiltakozás joga, valamint a Nemzeti Személyes Adatok Feldolgozását Felügyelő Hatósághoz (ANSPDCP) történő panasztétel joga."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie Szabályzat",
+      "updated": "Utolsó frissítés",
+      "sections": [
+        {
+          "heading": "1. Mi a cookie",
+          "body": "A cookie-k kis méretű szövegfájlok, amelyeket az eszközén tárolunk egy weboldal meglátogatásakor, a weboldal megfelelő működése és a használat megértése érdekében."
+        },
+        {
+          "heading": "2. Feltétlenül szükséges cookie-k",
+          "body": "Ezek a cookie-k elengedhetetlenek a weboldal működéséhez (pl. a cookie-hozzájárulási preferencia megjegyzése), és nem kapcsolhatók ki."
+        },
+        {
+          "heading": "3. Opcionális cookie-k",
+          "body": "Az opcionális cookie-kat (pl. forgalomelemzés) csak az Ön hozzájárulásával használjuk, amelyet az első látogatáskor megjelenő hozzájárulási sávon ad meg."
+        },
+        {
+          "heading": "4. Preferenciák kezelése",
+          "body": "Az opcionális cookie-kat bármikor elfogadhatja vagy elutasíthatja a weboldalon megjelenő sávon, illetve böngészője beállításaiban."
+        }
+      ]
+    }
+  }
+}

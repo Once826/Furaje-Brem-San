@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "products": "Gama Produse",
+    "about": "Despre Noi",
+    "distributor": "Devino Distribuitor",
+    "contact": "Contact",
+    "ctaOffer": "Cere Ofertă B2B"
+  },
+  "languageSwitcher": {
+    "label": "Limbă"
+  },
+  "search": {
+    "placeholder": "Caută produse...",
+    "noResults": "Niciun rezultat."
+  },
+  "home": {
+    "heroTitle": "Furaje și Concentrate Nutriționale pentru Revânzători și Ferme",
+    "heroSubtitle": "Calitate constantă, recomandări tehnice de specialitate și condiții avantajoase de distribuție la nivel național.",
+    "heroCtaPrimary": "Solicită Ofertă Distribuitor",
+    "heroCtaSecondary": "Vezi Catalogul",
+    "aboutTitle": "Despre noi",
+    "aboutBody": "Furaje Brem comercializează furaje combinate, concentrate, premixuri, șroturi de soia și floarea-soarelui, precum și calciu furajer, fiind un partener stabil pentru distribuitori, puncte de vânzare și ferme din întreaga țară. Punem accent pe calitatea constantă a produselor, pe stocuri disponibile și pe recomandări adaptate fiecărei specii și categorii de vârstă.",
+    "values": {
+      "quality": {
+        "title": "100% Calitate Garantată",
+        "desc": "Formule standardizate, verificate constant, pentru rezultate previzibile în fermă."
+      },
+      "consulting": {
+        "title": "Consultanță Nutrițională",
+        "desc": "Recomandări de specialitate adaptate speciei, vârstei și obiectivelor de producție."
+      },
+      "delivery": {
+        "title": "Livrare & Stocuri Stabile",
+        "desc": "Disponibilitate constantă și livrare rapidă pentru partenerii din distribuție și retail."
+      }
+    },
+    "featuredTitle": "Produse recomandate",
+    "featuredSeeAll": "Vezi toate produsele",
+    "partnersTitle": "Partenerii noștri",
+    "contactTitle": "Colaborare pentru distribuitori",
+    "contactBody": "Suntem deschiși către colaborări cu distribuitori și puncte de vânzare din întreaga țară. Pentru oferte, prețuri și condiții de livrare, contactați-ne:",
+    "contactEmail": "anitabrem22@gmail.com",
+    "contactPhone": "+40 725 541 404",
+    "contactAddress": "Foieni, Satu Mare, România",
+    "contactAddressMapUrl": "https://maps.app.goo.gl/irYQXTstbnrhwyVZ9"
+  },
+  "distributor": {
+    "title": "Devino Distribuitor / Partener B2B",
+    "subtitle": "Completează formularul de mai jos și echipa noastră te va contacta cu o ofertă personalizată de preț și livrare.",
+    "fields": {
+      "name": "Nume și Prenume",
+      "company": "Denumire Companie / CUI",
+      "county": "Județ / Localitate",
+      "phone": "Număr de Telefon",
+      "email": "Adresă de Email",
+      "message": "Mesaj / Cantitate Estimată"
+    },
+    "gdprLabel": "Sunt de acord cu prelucrarea datelor cu caracter personal, conform",
+    "gdprLinkLabel": "Politicii de Confidențialitate",
+    "submit": "Trimite Solicitarea",
+    "submitNote": "Se va deschide aplicația dumneavoastră de email pentru finalizarea trimiterii."
+  },
+  "products": {
+    "title": "Produsele noastre",
+    "subtitle": "Filtrați produsele după categorie, specia de destinație, ambalaj sau brand.",
+    "filters": {
+      "category": "Categorie",
+      "animal": "Destinație",
+      "packageSize": "Ambalaj",
+      "brand": "Brand",
+      "all": "Toate",
+      "reset": "Resetează filtrele"
+    },
+    "chips": {
+      "all": "Toate",
+      "porci-scroafe": "Porci",
+      "pasari": "Păsări",
+      "vaci": "Vaci",
+      "iepuri": "Iepuri"
+    },
+    "packagingLabel": "Disponibil",
+    "noResults": "Nu am găsit produse pentru filtrele selectate.",
+    "quote": {
+      "button": "Cere Cotație",
+      "modalTitle": "Solicită o Cotație",
+      "fields": {
+        "name": "Nume și Prenume",
+        "company": "Denumire Companie",
+        "phone": "Număr de Telefon",
+        "email": "Adresă de Email",
+        "quantity": "Cantitate Estimată"
+      },
+      "submit": "Trimite Cererea",
+      "close": "Închide"
+    }
+  },
+  "productDetail": {
+    "back": "Înapoi la produse",
+    "brand": "Brand",
+    "category": "Categorie",
+    "packageSize": "Ambalaj disponibil",
+    "animals": "Destinație",
+    "description": "Descriere",
+    "notFound": "Produsul nu a fost găsit."
+  },
+  "categories": {
+    "concentrat": "Concentrat",
+    "furaj": "Furaj",
+    "premix": "Premix",
+    "srot": "Șrot",
+    "calciu-furajer": "Calciu furajer"
+  },
+  "animals": {
+    "pasari": "Păsări",
+    "porci-scroafe": "Porci / Scroafe",
+    "vitei": "Viței",
+    "vaci": "Vaci",
+    "oi": "Oi",
+    "miei": "Miei",
+    "iepuri": "Iepuri",
+    "protectie-sanatate": "Protecția sănătății"
+  },
+  "footer": {
+    "rights": "Toate drepturile rezervate.",
+    "company": {
+      "name": "FURAJE BREM SAN SRL",
+      "cui": "CUI/CIF: RO36097150",
+      "regCom": "Reg. Com.: J2016000489307",
+      "address": "Sediul Social: Foieni 517, Satu Mare, România",
+      "ansvsa": "Autorizație sanitară-veterinară ANSVSA nr. [de completat]"
+    },
+    "legal": {
+      "title": "Informații Legale",
+      "terms": "Termeni și Condiții de Utilizare",
+      "privacy": "Politica de Confidențialitate (GDPR)",
+      "cookies": "Politica de Cookie-uri"
+    },
+    "anpc": {
+      "title": "Soluționarea Litigiilor",
+      "sal": "Soluționarea Alternativă a Litigiilor (SAL)",
+      "sol": "Soluționarea Online a Litigiilor (SOL)"
+    }
+  },
+  "cookieConsent": {
+    "message": "Folosim cookie-uri pentru a asigura buna funcționare a site-ului și pentru a analiza traficul. Puteți alege ce categorii de cookie-uri acceptați.",
+    "acceptAll": "Acceptă Toate",
+    "rejectOptional": "Refuză Opționale",
+    "privacyLinkLabel": "Politica de Cookie-uri"
+  },
+  "legal": {
+    "terms": {
+      "title": "Termeni și Condiții de Utilizare",
+      "updated": "Ultima actualizare",
+      "sections": [
+        {
+          "heading": "1. Obiectul site-ului",
+          "body": "Acest site are rol strict informativ și de prezentare a gamei de produse comercializate de FURAJE BREM SAN SRL (\"Compania\"), fiind adresat distribuitorilor, revânzătorilor și fermelor interesate de o colaborare comercială (B2B)."
+        },
+        {
+          "heading": "2. Fără comenzi sau plăți online",
+          "body": "Site-ul nu permite plasarea de comenzi online, efectuarea de plăți sau încheierea de tranzacții comerciale directe prin intermediul acestuia. Formularele de contact și de solicitare a ofertei servesc exclusiv la inițierea unei discuții comerciale. Orice comandă, livrare, preț sau relație contractuală se stabilește exclusiv prin contracte comerciale semnate separat între FURAJE BREM SAN SRL și partenerul contractant."
+        },
+        {
+          "heading": "3. Conținutul site-ului",
+          "body": "Informațiile despre produse (descrieri, ambalaje, imagini) au caracter orientativ și pot suferi modificări fără notificare prealabilă. Compania depune eforturi rezonabile pentru acuratețea informațiilor, dar nu garantează absența erorilor materiale."
+        },
+        {
+          "heading": "4. Proprietate intelectuală",
+          "body": "Conținutul site-ului (texte, imagini, marcă, logo) aparține FURAJE BREM SAN SRL sau partenerilor săi și nu poate fi reprodus fără acord scris prealabil."
+        },
+        {
+          "heading": "5. Contact",
+          "body": "Pentru orice întrebare legată de acești termeni, ne puteți contacta la anitabrem22@gmail.com."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Politica de Confidențialitate (GDPR)",
+      "updated": "Ultima actualizare",
+      "sections": [
+        {
+          "heading": "1. Operator de date",
+          "body": "Operatorul datelor cu caracter personal colectate prin acest site este FURAJE BREM SAN SRL, CUI RO36097150, Reg. Com. J2016000489307, cu sediul în Foieni 517, Satu Mare, România. Pentru orice solicitare privind datele dumneavoastră, ne puteți contacta la anitabrem22@gmail.com."
+        },
+        {
+          "heading": "2. Ce date colectăm",
+          "body": "Colectăm datele pe care ni le furnizați voluntar prin formularele de pe site (nume, denumire companie/CUI, județ/localitate, telefon, email, mesaj), precum și date tehnice minime necesare funcționării site-ului (ex. preferințe cookie)."
+        },
+        {
+          "heading": "3. Scopul prelucrării",
+          "body": "Datele sunt folosite exclusiv pentru a răspunde solicitărilor dumneavoastră de ofertă, colaborare sau informare comercială și pentru comunicarea ulterioară legată de aceste solicitări."
+        },
+        {
+          "heading": "4. Temeiul legal",
+          "body": "Prelucrarea se bazează pe consimțământul dumneavoastră, exprimat explicit la trimiterea formularelor, conform Regulamentului (UE) 2016/679 (GDPR)."
+        },
+        {
+          "heading": "5. Durata stocării",
+          "body": "Datele sunt păstrate pe durata necesară derulării discuției comerciale și, ulterior, conform obligațiilor legale aplicabile."
+        },
+        {
+          "heading": "6. Drepturile dumneavoastră",
+          "body": "Aveți dreptul de acces, rectificare, ștergere, restricționare a prelucrării, portabilitate a datelor și opoziție, precum și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Politica de Cookie-uri",
+      "updated": "Ultima actualizare",
+      "sections": [
+        {
+          "heading": "1. Ce sunt cookie-urile",
+          "body": "Cookie-urile sunt fișiere text de mici dimensiuni stocate pe dispozitivul dumneavoastră atunci când vizitați un site, folosite pentru buna funcționare a acestuia și pentru înțelegerea modului de utilizare."
+        },
+        {
+          "heading": "2. Cookie-uri strict necesare",
+          "body": "Aceste cookie-uri sunt esențiale pentru funcționarea site-ului (ex. reținerea preferinței privind consimțământul cookie) și nu pot fi dezactivate."
+        },
+        {
+          "heading": "3. Cookie-uri opționale",
+          "body": "Cookie-urile opționale (ex. de analiză a traficului) sunt folosite doar cu acordul dumneavoastră, exprimat prin bannerul de consimțământ afișat la prima vizită."
+        },
+        {
+          "heading": "4. Gestionarea preferințelor",
+          "body": "Puteți accepta sau refuza cookie-urile opționale din bannerul afișat pe site sau din setările browser-ului dumneavoastră, în orice moment."
+        }
+      ]
+    }
+  }
+}
