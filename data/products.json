@@ -1802,7 +1802,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-pui-crestere.svg"
+      "/images/products/protena-sac-pui.png"
     ],
     "name": {
       "ro": "Concentrat pui creștere",
@@ -1838,7 +1838,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-concentrat-gaini.webp"
+      "/images/products/protena-sac-gaini.png"
     ],
     "name": {
       "ro": "Concentrat găini ouătoare",
@@ -1874,7 +1874,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-pui-starter.svg"
+      "/images/products/protena-sac-pui.png"
     ],
     "name": {
       "ro": "Furaj pui starter",
@@ -1910,7 +1910,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-pui-crestere.svg"
+      "/images/products/protena-sac-pui.png"
     ],
     "name": {
       "ro": "Furaj pui creștere",
@@ -1946,7 +1946,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-curcani-starter.svg"
+      "/images/products/protena-sac-curcani.png"
     ],
     "name": {
       "ro": "Furaj curcă starter",
@@ -1982,7 +1982,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-curcani-crestere.svg"
+      "/images/products/protena-sac-curcani.png"
     ],
     "name": {
       "ro": "Furaj curcă creștere",
@@ -2014,7 +2014,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-gaina.svg"
+      "/images/products/protena-sac-gaini.png"
     ],
     "name": {
       "ro": "Furaj găini ouătoare",
@@ -2050,7 +2050,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Concentrat Porcomix Premium purcel",
@@ -2086,7 +2086,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Concentrat Porcomix Premium îngrășare",
@@ -2118,7 +2118,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Furaj purcei prestarter",
@@ -2150,7 +2150,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Furaj purcei starter",
@@ -2182,7 +2182,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Furaj purcei îngrășare",
@@ -2214,7 +2214,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-porci-starter.svg"
+      "/images/products/protena-sac-porci.png"
     ],
     "name": {
       "ro": "Concentrat scroafe lactație",
@@ -2246,7 +2246,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-vitel-starter.svg"
+      "/images/products/protena-sac-rumegatoare.png"
     ],
     "name": {
       "ro": "Furaj viței starter",
@@ -2278,7 +2278,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-vitel-crestere.svg"
+      "/images/products/protena-sac-rumegatoare.png"
     ],
     "name": {
       "ro": "Furaj viței creștere",
@@ -2310,7 +2310,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-miel-starter.svg"
+      "/images/products/protena-sac-rumegatoare.png"
     ],
     "name": {
       "ro": "Furaj miei starter",
@@ -2342,7 +2342,7 @@
     },
     "featured": false,
     "images": [
-      "/images/products/protena-miel-crestere.svg"
+      "/images/products/protena-sac-rumegatoare.png"
     ],
     "name": {
       "ro": "Furaj miei creștere",
