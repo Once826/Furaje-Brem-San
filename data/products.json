@@ -274,7 +274,7 @@
   {
     "id": "7a3959c2-7350-4a5e-a1fa-5944ab6c2fe1",
     "slug": "big-egg",
-    "category": "premix",
+    "category": "suplimente",
     "targetAnimals": [
       "pasari"
     ],
@@ -562,7 +562,7 @@
   {
     "id": "b164cb74-43d4-47bd-a1bf-7eec6e5f8c86",
     "slug": "aminomast",
-    "category": "premix",
+    "category": "suplimente",
     "targetAnimals": [
       "porci-scroafe"
     ],
@@ -726,7 +726,7 @@
   {
     "id": "3c609888-1bba-4e5a-b7c5-5a475f1b0792",
     "slug": "san-energy",
-    "category": "premix",
+    "category": "suplimente",
     "targetAnimals": [
       "porci-scroafe"
     ],
@@ -1046,7 +1046,7 @@
   {
     "id": "56bda2bf-0783-486d-9bfa-dbe53c50c609",
     "slug": "antilaxan",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vitei"
     ],
@@ -1078,7 +1078,7 @@
   {
     "id": "9ac85c11-daae-49c0-bb41-3423d5f6d6e1",
     "slug": "sanolyte",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vitei"
     ],
@@ -1110,7 +1110,7 @@
   {
     "id": "976da28d-de3e-4718-839d-a261fcb5639a",
     "slug": "cotosan",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vitei"
     ],
@@ -1334,7 +1334,7 @@
   {
     "id": "27a40e57-9510-418e-b202-bf9d05e7dea8",
     "slug": "kristallheffe",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1366,7 +1366,7 @@
   {
     "id": "613bc07c-286e-4406-a63a-a6aac6f36002",
     "slug": "protamilk",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1398,7 +1398,7 @@
   {
     "id": "5935fef2-e18a-4f54-a879-f1d24890df61",
     "slug": "fertisan",
-    "category": "premix",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1430,7 +1430,7 @@
   {
     "id": "10551fd1-87ee-4031-8c3c-9e9645562b19",
     "slug": "leckeimer",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1590,7 +1590,7 @@
   {
     "id": "c522eb1a-d254-4762-b0d7-f605232d2b3b",
     "slug": "leckschale",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1622,7 +1622,7 @@
   {
     "id": "54ff3f31-00b1-4ce5-b8ea-867261564f10",
     "slug": "sanocid",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "protectie-sanatate"
     ],
@@ -1654,7 +1654,7 @@
   {
     "id": "0c7aeafe-0866-481f-bc45-823b0c530501",
     "slug": "sano-san",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "protectie-sanatate"
     ],
@@ -1686,7 +1686,7 @@
   {
     "id": "57dd4576-97e9-47a9-a50e-40b874e7f654",
     "slug": "mykosan",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "protectie-sanatate"
     ],
@@ -1718,7 +1718,7 @@
   {
     "id": "daf7555c-3676-4df0-adcc-b20c0ca8efd0",
     "slug": "boli-san-cal",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "vaci"
     ],
@@ -1750,7 +1750,7 @@
   {
     "id": "fe3e7abb-2adf-49bc-b8ed-79799933a69f",
     "slug": "piglobin",
-    "category": "furaj",
+    "category": "suplimente",
     "targetAnimals": [
       "porci-scroafe"
     ],

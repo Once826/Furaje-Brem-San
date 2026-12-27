@@ -1,12 +1,16 @@
 {
   "nav": {
     "home": "Acasă",
-    "products": "Gama Produse",
+    "products": "Produse",
     "about": "Despre Noi",
     "distributor": "Devino Distribuitor",
     "contact": "Contact",
     "ctaOffer": "Cere Ofertă",
-    "menuToggle": "Meniu"
+    "menuToggle": "Meniu",
+    "destinations": "Destinație",
+    "categories": "Categorii",
+    "allFor": "Toate produsele pentru",
+    "universal": "Pentru toate speciile"
   },
   "languageSwitcher": {
     "label": "Limbă"
@@ -127,7 +131,8 @@
     "furaj": "Furaj",
     "premix": "Premix",
     "srot": "Șrot",
-    "calciu-furajer": "Calciu furajer"
+    "calciu-furajer": "Calciu furajer",
+    "suplimente": "Suplimente"
   },
   "animals": {
     "pasari": "Păsări",

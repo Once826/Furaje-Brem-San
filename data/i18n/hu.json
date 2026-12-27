@@ -1,12 +1,16 @@
 {
   "nav": {
     "home": "Kezdőlap",
-    "products": "Termékkínálat",
+    "products": "Termékek",
     "about": "Rólunk",
     "distributor": "Legyen Viszonteladó",
     "contact": "Kapcsolat",
     "ctaOffer": "Ajánlatkérés",
-    "menuToggle": "Menü"
+    "menuToggle": "Menü",
+    "destinations": "Célállatok",
+    "categories": "Kategóriák",
+    "allFor": "Minden termék",
+    "universal": "Minden állatfajnak"
   },
   "languageSwitcher": {
     "label": "Nyelv"
@@ -127,7 +131,8 @@
     "furaj": "Takarmány",
     "premix": "Premix",
     "srot": "Dara",
-    "calciu-furajer": "Takarmány Kálcium"
+    "calciu-furajer": "Takarmány Kálcium",
+    "suplimente": "Kiegészítők"
   },
   "animals": {
     "pasari": "Baromfi",

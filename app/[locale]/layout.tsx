@@ -8,6 +8,8 @@ import { buildAlternates, OG_LOCALE, SITE_NAME, SITE_URL } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
+import { getAllProducts } from "@/lib/products";
+import { CATEGORIES, TARGET_ANIMALS } from "@/lib/product-constants";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -65,6 +67,13 @@ export default async function LocaleLayout({
     notFound();
   }
   const dict = getDictionary(locale);
+  const products = await getAllProducts();
+  const productMenu = TARGET_ANIMALS.flatMap((animal) => {
+    const categories = CATEGORIES.filter((category) =>
+      products.some((product) => product.category === category && product.targetAnimals.includes(animal))
+    );
+    return categories.length ? [{ animal, categories }] : [];
+  });
 
   const organizationJsonLd = {
     "@context": "https://schema.org",
@@ -95,7 +104,7 @@ export default async function LocaleLayout({
             __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c"),
           }}
         />
-        <Header locale={locale} dict={dict} />
+        <Header locale={locale} dict={dict} productMenu={productMenu} />
         <main className="flex-1">{children}</main>
         <Footer locale={locale} dict={dict} />
         <CookieConsentBanner locale={locale} dict={dict} />

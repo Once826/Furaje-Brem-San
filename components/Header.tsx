@@ -6,13 +6,16 @@ import { usePathname } from "next/navigation";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import LanguageSwitcher from "./LanguageSwitcher";
 import NavLink from "./NavLink";
+import ProductNavMenu, { type ProductMenuBranch } from "./ProductNavMenu";
 
 export default function Header({
   locale,
   dict,
+  productMenu,
 }: {
   locale: Locale;
   dict: Dictionary;
+  productMenu: ProductMenuBranch[];
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -35,7 +38,7 @@ export default function Header({
 
         <nav className="hidden flex-1 flex-wrap items-center justify-center gap-x-5 gap-y-1 md:flex">
           <NavLink href={`/${locale}`}>{dict.nav.home}</NavLink>
-          <NavLink href={`/${locale}/products`}>{dict.nav.products}</NavLink>
+          <ProductNavMenu locale={locale} dict={dict} branches={productMenu} />
           <NavLink href={`/${locale}#despre-noi`}>{dict.nav.about}</NavLink>
           <NavLink href={`/${locale}#contact`}>{dict.nav.contact}</NavLink>
         </nav>
@@ -83,9 +86,7 @@ export default function Header({
           <NavLink href={`/${locale}`} className="block w-full pt-2">
             {dict.nav.home}
           </NavLink>
-          <NavLink href={`/${locale}/products`} className="block w-full pt-2">
-            {dict.nav.products}
-          </NavLink>
+          <ProductNavMenu locale={locale} dict={dict} branches={productMenu} mobile />
           <NavLink href={`/${locale}#despre-noi`} className="block w-full pt-2">
             {dict.nav.about}
           </NavLink>

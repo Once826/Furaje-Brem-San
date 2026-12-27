@@ -6,6 +6,7 @@ export type Category =
   | "concentrat"
   | "furaj"
   | "premix"
+  | "suplimente"
   | "srot"
   | "calciu-furajer";
 
@@ -23,6 +24,7 @@ export const CATEGORIES: Category[] = [
   "concentrat",
   "furaj",
   "premix",
+  "suplimente",
   "srot",
   "calciu-furajer",
 ];
