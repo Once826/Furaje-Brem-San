@@ -1778,5 +1778,581 @@
     },
     "createdAt": "2026-12-27T14:49:54.363Z",
     "updatedAt": "2026-12-27T14:49:54.363Z"
+  },
+  {
+    "id": "a3c9a163-d55c-47ad-818a-e2460d41e0fd",
+    "slug": "protena-concentrat-pui-crestere",
+    "category": "concentrat",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-pui-crestere.svg"
+    ],
+    "name": {
+      "ro": "Concentrat pui creștere",
+      "hu": "Csirke növekedési koncentrátum"
+    },
+    "description": {
+      "ro": "Concentrat pentru prepararea rației puilor în etapa de creștere. Completează cerealele cu proteine, aminoacizi, vitamine și minerale; se amestecă în furaj conform etichetei.",
+      "hu": "Növekedési szakaszban lévő csirkék takarmányának készítéséhez való koncentrátum. Fehérjével, aminosavakkal, vitaminokkal és ásványi anyagokkal egészíti ki a gabonát; a címke szerint kell a takarmányba keverni."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "9d5cc429-fb95-408e-8e93-13574be978e7",
+    "slug": "protena-concentrat-gaini-ouatoare",
+    "category": "concentrat",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-concentrat-gaini.webp"
+    ],
+    "name": {
+      "ro": "Concentrat găini ouătoare",
+      "hu": "Tojótyúk koncentrátum"
+    },
+    "description": {
+      "ro": "Concentrat destinat preparării furajului pentru găini ouătoare de peste 20 de săptămâni. Susține producția și calitatea ouălor; Protena indică un raport de amestec de 20%, care poate varia în funcție de baza cerealieră.",
+      "hu": "20 hetesnél idősebb tojótyúkok takarmányának készítéséhez való koncentrátum. Támogatja a tojástermelést és a tojásminőséget; a Protena 20%-os keverési arányt ad meg, amely a gabonaalaptól függően változhat."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "0230e2cb-f0bb-447e-bc95-fcdc9a198b1b",
+    "slug": "protena-furaj-pui-starter",
+    "category": "furaj",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-pui-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj pui starter",
+      "hu": "Csibe indító takarmány"
+    },
+    "description": {
+      "ro": "Furaj combinat complet pentru pui, de la ecloziune până la 3 săptămâni. Aportul echilibrat de nutrienți, vitamine și minerale susține creșterea și dezvoltarea; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány csibéknek a kikeléstől 3 hetes korig. Kiegyensúlyozott tápanyag-, vitamin- és ásványianyag-tartalma támogatja a növekedést és fejlődést; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "6a63ee9a-3511-43f2-9501-b07ea700c3c2",
+    "slug": "protena-furaj-pui-crestere",
+    "category": "furaj",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-pui-crestere.svg"
+    ],
+    "name": {
+      "ro": "Furaj pui creștere",
+      "hu": "Csibe növekedési takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru pui în etapa de creștere, de la aproximativ 3 săptămâni. Oferă nutrienții necesari dezvoltării și se administrează ca atare.",
+      "hu": "Teljes értékű takarmány növekedési szakaszban lévő, körülbelül 3 hetes kortól etetett csirkéknek. A fejlődéshez szükséges tápanyagokat biztosítja; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "3042ce1b-66fa-406b-af7b-24a65ed64c28",
+    "slug": "protena-furaj-curca-starter",
+    "category": "furaj",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-curcani-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj curcă starter",
+      "hu": "Pulyka indító takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru puii de curcă de la ecloziune până la 6 săptămâni, cu nutrienți pentru creștere și dezvoltare. Se administrează ca atare.",
+      "hu": "Teljes értékű takarmány pulykacsibéknek a kikeléstől 6 hetes korig, a növekedéshez és fejlődéshez szükséges tápanyagokkal. Önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "bd90244d-c1a5-4dfc-9534-35a854896409",
+    "slug": "protena-furaj-curca-crestere",
+    "category": "furaj",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-curcani-crestere.svg"
+    ],
+    "name": {
+      "ro": "Furaj curcă creștere",
+      "hu": "Pulyka növekedési takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru pui de curcă în etapa de creștere, formulat pentru susținerea dezvoltării și a sporului în greutate. Se administrează ca atare.",
+      "hu": "Teljes értékű takarmány növekedési szakaszban lévő pulykáknak, a fejlődés és a súlygyarapodás támogatására. Önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "f59432f2-7964-4018-8eff-56ffffdf39bf",
+    "slug": "protena-furaj-gaini-ouatoare",
+    "category": "furaj",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-gaina.svg"
+    ],
+    "name": {
+      "ro": "Furaj găini ouătoare",
+      "hu": "Tojótyúk takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru găini ouătoare de peste 20 de săptămâni. Furnizează nutrienți, proteine, aminoacizi, vitamine și minerale pentru susținerea ouatului și a calității ouălor. Se administrează ca atare.",
+      "hu": "Teljes értékű takarmány 20 hetesnél idősebb tojótyúkoknak. A tojástermelést és a tojásminőséget támogató tápanyagokat, fehérjéket, aminosavakat, vitaminokat és ásványi anyagokat biztosítja. Önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "bfb5cd5c-797a-43d5-acb9-b62c4db75983",
+    "slug": "protena-porcomix-premium-purcel",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Concentrat Porcomix Premium purcel",
+      "hu": "Porcomix Premium malac koncentrátum"
+    },
+    "description": {
+      "ro": "Concentrat Protena pentru prepararea furajului destinat purceilor. Aportul de proteine, aminoacizi, vitamine și minerale completează baza cerealieră; se utilizează în proporția de pe etichetă.",
+      "hu": "Protena koncentrátum malacok takarmányának készítéséhez. Fehérjével, aminosavakkal, vitaminokkal és ásványi anyagokkal egészíti ki a gabonaalapot; a címkén megadott arányban használandó."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "d452f300-da66-4f8a-b50a-a3df5cd6ffea",
+    "slug": "protena-porcomix-premium-ingrasare",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Concentrat Porcomix Premium îngrășare",
+      "hu": "Porcomix Premium hizlaló sertés koncentrátum"
+    },
+    "description": {
+      "ro": "Concentrat pentru prepararea furajului porcilor în creștere și îngrășare. Completează cerealele cu nutrienții necesari etapei; dozarea se face conform etichetei și greutății animalelor.",
+      "hu": "Növekedő és hizlalásban lévő sertések takarmányának készítéséhez való koncentrátum. A gabonát az adott szakaszhoz szükséges tápanyagokkal egészíti ki; az adagolást a címke és az állatok testtömege szerint kell végezni."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "d0c90c43-ee66-43f9-84d3-7de9eadf2268",
+    "slug": "protena-furaj-purcei-prestarter",
+    "category": "furaj",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj purcei prestarter",
+      "hu": "Malac prestarter takarmány"
+    },
+    "description": {
+      "ro": "Furaj pentru purcei în etapa prestarter, înainte de trecerea la starter. Oferta Protena îl listează ca produs distinct; respectați indicațiile de utilizare de pe ambalaj.",
+      "hu": "Prestarter takarmány malacoknak, a starter takarmányra való áttérés előtti szakaszra. A Protena ajánlata külön termékként sorolja fel; kövesse a csomagoláson található használati utasítást."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "01a732e6-21ec-48c9-9a1a-b7aa9ef33166",
+    "slug": "protena-furaj-purcei-starter",
+    "category": "furaj",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj purcei starter",
+      "hu": "Malac starter takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru purcei după înțărcare, cu greutatea de aproximativ 12–25 kg. Susține dezvoltarea digestivă și creșterea; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány választás utáni, körülbelül 12–25 kg-os malacoknak. Támogatja az emésztőrendszer fejlődését és a növekedést; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "0f9426ad-b3e8-44c6-bd46-7435921b4fd9",
+    "slug": "protena-furaj-purcei-ingrasare",
+    "category": "furaj",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj purcei îngrășare",
+      "hu": "Malac hizlaló takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru porci în etapa de creștere și îngrășare, aproximativ 25–90 kg. Oferă un aport echilibrat de energie și nutrienți pentru spor; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány növekedési és hizlalási szakaszban lévő, körülbelül 25–90 kg-os sertéseknek. Kiegyensúlyozott energia- és tápanyagellátást biztosít a gyarapodáshoz; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "93d777fc-e47c-4d7f-af80-0dd17dc36020",
+    "slug": "protena-concentrat-scroafe-lactatie",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-porci-starter.svg"
+    ],
+    "name": {
+      "ro": "Concentrat scroafe lactație",
+      "hu": "Szoptató koca koncentrátum"
+    },
+    "description": {
+      "ro": "Concentrat pentru prepararea furajului scroafelor în lactație. Este formulat pentru o fază cu cerințe nutritive ridicate și contribuie la susținerea producției de lapte; se amestecă conform instrucțiunilor.",
+      "hu": "Szoptató kocák takarmányának készítéséhez való koncentrátum. A magas tápanyagigényű időszakra készült, és támogatja a tejtermelést; az előírás szerint kell bekeverni."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "78a4171b-1dd4-4dc7-a2c1-2fe77cdf65cd",
+    "slug": "protena-furaj-vitei-starter",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-vitel-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj viței starter",
+      "hu": "Borjú indító takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru viței cu greutatea de până la 100 kg. Conține nutrienți și un raport echilibrat de aminoacizi, energie, vitamine și minerale pentru creștere și dezvoltare; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány legfeljebb 100 kg-os borjaknak. A növekedést és fejlődést kiegyensúlyozott aminosav-, energia-, vitamin- és ásványianyag-ellátással támogatja; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "e0614bfe-5315-4aa6-ae37-42c04a305dec",
+    "slug": "protena-furaj-vitei-crestere",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-vitel-crestere.svg"
+    ],
+    "name": {
+      "ro": "Furaj viței creștere",
+      "hu": "Borjú növekedési takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru viței cu greutatea între 100 și 250 kg. Aportul echilibrat de aminoacizi, energie, vitamine și minerale susține sporul și dezvoltarea; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány 100–250 kg-os borjaknak. A kiegyensúlyozott aminosav-, energia-, vitamin- és ásványianyag-ellátás támogatja a gyarapodást és fejlődést; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "509a122e-471d-49f3-89c7-aab67c3e503b",
+    "slug": "protena-furaj-miei-starter",
+    "category": "furaj",
+    "targetAnimals": [
+      "miei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-miel-starter.svg"
+    ],
+    "name": {
+      "ro": "Furaj miei starter",
+      "hu": "Bárány indító takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru miei între 10 zile și 6 săptămâni. Conține materii prime și un raport echilibrat de aminoacizi, energie, vitamine și minerale pentru creștere; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány 10 napos és 6 hetes kor közötti bárányoknak. A növekedéshez szükséges alapanyagokat, kiegyensúlyozott aminosavakat, energiát, vitaminokat és ásványi anyagokat tartalmazza; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
+  },
+  {
+    "id": "bc9c1e85-f5ea-4c33-a03d-03bc81fe7e36",
+    "slug": "protena-furaj-miei-crestere",
+    "category": "furaj",
+    "targetAnimals": [
+      "miei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Protena",
+      "hu": "Protena"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/protena-miel-crestere.svg"
+    ],
+    "name": {
+      "ro": "Furaj miei creștere",
+      "hu": "Bárány növekedési takarmány"
+    },
+    "description": {
+      "ro": "Furaj complet pentru miei de peste 6 săptămâni. Formula cu aminoacizi, energie, vitamine și minerale susține creșterea și dezvoltarea; se administrează ca atare.",
+      "hu": "Teljes értékű takarmány 6 hetesnél idősebb bárányoknak. Aminosavakat, energiát, vitaminokat és ásványi anyagokat tartalmazó formulája támogatja a növekedést és fejlődést; önmagában etetendő."
+    },
+    "createdAt": "2026-12-27T15:04:50.762Z",
+    "updatedAt": "2026-12-27T15:04:50.762Z"
   }
 ]
