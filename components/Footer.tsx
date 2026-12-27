@@ -28,7 +28,7 @@ export default function Footer({
           <ul className="mt-3 space-y-1 text-sm">
             <li>
               <Link
-                href={`/${locale}/termeni`}
+                href={`/${locale}/terms`}
                 className="text-[var(--color-background)]/80 hover:text-[var(--color-secondary)]"
               >
                 {legal.terms}
@@ -36,7 +36,7 @@ export default function Footer({
             </li>
             <li>
               <Link
-                href={`/${locale}/confidentialitate`}
+                href={`/${locale}/privacy`}
                 className="text-[var(--color-background)]/80 hover:text-[var(--color-secondary)]"
               >
                 {legal.privacy}
@@ -44,7 +44,7 @@ export default function Footer({
             </li>
             <li>
               <Link
-                href={`/${locale}/cookie-uri`}
+                href={`/${locale}/cookies`}
                 className="text-[var(--color-background)]/80 hover:text-[var(--color-secondary)]"
               >
                 {legal.cookies}

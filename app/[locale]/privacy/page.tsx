@@ -12,12 +12,12 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
 
   return {
-    title: dict.legal.terms.title,
-    alternates: buildAlternates("/termeni", locale),
+    title: dict.legal.privacy.title,
+    alternates: buildAlternates("/privacy", locale),
   };
 }
 
-export default async function TermsPage({
+export default async function PrivacyPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -25,7 +25,7 @@ export default async function TermsPage({
   const { locale: rawLocale } = await params;
   const locale: Locale = isLocale(rawLocale) ? rawLocale : "ro";
   const dict = getDictionary(locale);
-  const t = dict.legal.terms;
+  const t = dict.legal.privacy;
 
   return (
     <div className="mx-auto max-w-3xl px-6 py-16">

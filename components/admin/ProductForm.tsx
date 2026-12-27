@@ -13,8 +13,11 @@ import {
 type ProductFormValues = {
   category: Category;
   targetAnimals: TargetAnimal[];
-  packageSizes: string;
-  brand: string;
+  packageSizesRo: string;
+  packageSizesHu: string;
+  brandRo: string;
+  brandHu: string;
+  slug: string;
   featured: boolean;
   images: string[];
   nameRo: string;
@@ -27,8 +30,11 @@ function toFormValues(product?: Product): ProductFormValues {
   return {
     category: product?.category ?? CATEGORIES[0],
     targetAnimals: product?.targetAnimals ?? [],
-    packageSizes: product?.packageSizes.join(", ") ?? "",
-    brand: product?.brand ?? "",
+    packageSizesRo: product?.packageSizes.map((s) => s.ro).join(", ") ?? "",
+    packageSizesHu: product?.packageSizes.map((s) => s.hu).join(", ") ?? "",
+    brandRo: product?.brand?.ro ?? "",
+    brandHu: product?.brand?.hu ?? "",
+    slug: product?.slug ?? "",
     featured: product?.featured ?? false,
     images: product?.images ?? [],
     nameRo: product?.name.ro ?? "",
@@ -98,11 +104,13 @@ export default function ProductForm({ product }: { product?: Product }) {
       setError("Numele produsului este obligatoriu în ambele limbi.");
       return;
     }
-    const packageSizes = values.packageSizes
-      .split(",")
-      .map((s) => s.trim())
-      .filter(Boolean);
-    if (packageSizes.length === 0) {
+    const sizesRo = values.packageSizesRo.split(",").map((s) => s.trim()).filter(Boolean);
+    const sizesHu = values.packageSizesHu.split(",").map((s) => s.trim()).filter(Boolean);
+    if (!values.slug.trim() || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(values.slug.trim())) {
+      setError("Completați un URL în engleză, folosind litere mici, cifre și cratime.");
+      return;
+    }
+    if (sizesRo.length === 0 || sizesRo.length !== sizesHu.length || sizesRo.some((s, i) => !sizesHu[i])) {
       setError("Introduceți cel puțin o dimensiune de ambalaj.");
       return;
     }
@@ -113,9 +121,11 @@ export default function ProductForm({ product }: { product?: Product }) {
 
     const payload = {
       category: values.category,
+      slug: values.slug.trim(),
       targetAnimals: values.targetAnimals,
-      packageSizes,
-      brand: values.brand.trim() || undefined,
+      packageSizes: sizesRo.map((ro, i) => ({ ro, hu: sizesHu[i] })),
+      brand: values.brandRo.trim() || values.brandHu.trim()
+        ? { ro: values.brandRo.trim(), hu: values.brandHu.trim() } : undefined,
       featured: values.featured,
       images: values.images,
       name: { ro: values.nameRo.trim(), hu: values.nameHu.trim() },
@@ -161,6 +171,10 @@ export default function ProductForm({ product }: { product?: Product }) {
       )}
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <label className="block text-sm font-medium text-[var(--color-text)] sm:col-span-2">
+          English URL slug
+          <input type="text" required value={values.slug} onChange={(e) => setValues((v) => ({ ...v, slug: e.target.value }))} placeholder="protamino-classico" className="input-field mt-1" />
+        </label>
         <label className="block text-sm font-medium text-[var(--color-text)]">
           Nume (RO)
           <input
@@ -231,16 +245,20 @@ export default function ProductForm({ product }: { product?: Product }) {
         </label>
 
         <label className="block text-sm font-medium text-[var(--color-text)]">
-          Brand (opțional)
+          Brand (RO)
           <input
             type="text"
             placeholder="ex: Brem"
-            value={values.brand}
+            value={values.brandRo}
             onChange={(e) =>
-              setValues((v) => ({ ...v, brand: e.target.value }))
+              setValues((v) => ({ ...v, brandRo: e.target.value }))
             }
             className="input-field mt-1"
           />
+        </label>
+        <label className="block text-sm font-medium text-[var(--color-text)]">
+          Brand (HU)
+          <input type="text" value={values.brandHu} onChange={(e) => setValues((v) => ({ ...v, brandHu: e.target.value }))} className="input-field mt-1" />
         </label>
       </div>
 
@@ -265,16 +283,20 @@ export default function ProductForm({ product }: { product?: Product }) {
       </fieldset>
 
       <label className="block text-sm font-medium text-[var(--color-text)]">
-        Dimensiuni ambalaj (separate prin virgulă)
+        Dimensiuni ambalaj (RO, separate prin virgulă)
         <input
           type="text"
           placeholder="25kg, 40kg, bulk"
-          value={values.packageSizes}
+          value={values.packageSizesRo}
           onChange={(e) =>
-            setValues((v) => ({ ...v, packageSizes: e.target.value }))
+            setValues((v) => ({ ...v, packageSizesRo: e.target.value }))
           }
           className="input-field mt-1"
         />
+      </label>
+      <label className="block text-sm font-medium text-[var(--color-text)]">
+        Dimensiuni ambalaj (HU, separate prin virgulă)
+        <input type="text" value={values.packageSizesHu} onChange={(e) => setValues((v) => ({ ...v, packageSizesHu: e.target.value }))} className="input-field mt-1" />
       </label>
 
       <label className="flex items-center gap-2 text-sm font-medium text-[var(--color-text)]">

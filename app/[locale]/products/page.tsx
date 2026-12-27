@@ -16,7 +16,7 @@ export async function generateMetadata({
   return {
     title: dict.products.title,
     description: dict.products.subtitle,
-    alternates: buildAlternates("/produse", locale),
+    alternates: buildAlternates("/products", locale),
   };
 }
 

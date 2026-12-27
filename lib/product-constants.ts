@@ -45,10 +45,11 @@ export interface LocalizedText {
 
 export interface Product {
   id: string;
+  slug: string;
   category: Category;
   targetAnimals: TargetAnimal[];
-  packageSizes: string[];
-  brand?: string;
+  packageSizes: LocalizedText[];
+  brand?: LocalizedText;
   featured: boolean;
   images: string[];
   name: LocalizedText;

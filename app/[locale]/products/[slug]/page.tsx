@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getDictionary, isLocale, type Locale } from "@/lib/i18n";
-import { getProductById } from "@/lib/products";
-import { buildAlternates } from "@/lib/seo";
+import { getProductById, getProductBySlug } from "@/lib/products";
+import { buildAlternates, SITE_URL } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: string; id: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
-  const { locale: rawLocale, id } = await params;
+  const { locale: rawLocale, slug } = await params;
   const locale: Locale = isLocale(rawLocale) ? rawLocale : "ro";
-  const product = await getProductById(id);
+  const product = await getProductBySlug(slug) ?? await getProductById(slug);
 
   if (!product) {
     return {};
@@ -26,7 +26,7 @@ export async function generateMetadata({
   return {
     title: name,
     description,
-    alternates: buildAlternates(`/produse/${id}`, locale),
+    alternates: buildAlternates(`/products/${product.slug}`, locale),
     openGraph: image
       ? { title: name, description, images: [{ url: image }] }
       : { title: name, description },
@@ -36,14 +36,16 @@ export async function generateMetadata({
 export default async function ProductDetailPage({
   params,
 }: {
-  params: Promise<{ locale: string; id: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { locale: rawLocale, id } = await params;
+  const { locale: rawLocale, slug } = await params;
   const locale: Locale = isLocale(rawLocale) ? rawLocale : "ro";
   const dict = getDictionary(locale);
-  const product = await getProductById(id);
+  const product = await getProductBySlug(slug);
 
   if (!product) {
+    const legacyProduct = await getProductById(slug);
+    if (legacyProduct) redirect(`/${locale}/products/${legacyProduct.slug}`);
     notFound();
   }
 
@@ -54,11 +56,30 @@ export default async function ProductDetailPage({
     product.images.length > 0
       ? product.images
       : ["/images/products/placeholder-concentrat.svg"];
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    image: images,
+    brand: product.brand?.[locale]
+      ? { "@type": "Brand", name: product.brand[locale] }
+      : undefined,
+    category: categoryLabel,
+    url: `${SITE_URL}/${locale}/products/${product.slug}`,
+  };
 
   return (
     <div className="mx-auto max-w-5xl px-6 py-12">
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(productJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <Link
-        href={`/${locale}/produse`}
+        href={`/${locale}/products`}
         className="text-sm font-semibold text-[var(--color-primary)] hover:text-[var(--color-secondary)] hover:underline"
       >
         ← {dict.productDetail.back}
@@ -101,9 +122,9 @@ export default async function ProductDetailPage({
             <span className="badge-soft w-fit rounded-full px-3 py-1 text-xs font-semibold">
               {categoryLabel}
             </span>
-            {product.brand && (
+            {product.brand?.[locale] && (
               <span className="w-fit rounded-full bg-[var(--color-background)] px-3 py-1 text-xs font-semibold text-[var(--color-text-muted)]">
-                {product.brand}
+                {product.brand[locale]}
               </span>
             )}
           </div>
@@ -133,10 +154,10 @@ export default async function ProductDetailPage({
             <div className="mt-2 flex flex-wrap gap-2">
               {product.packageSizes.map((size) => (
                 <span
-                  key={size}
+                  key={size[locale]}
                   className="rounded bg-[var(--color-background)] px-2 py-1 text-xs text-[var(--color-text-muted)]"
                 >
-                  {size}
+                  {size[locale]}
                 </span>
               ))}
             </div>

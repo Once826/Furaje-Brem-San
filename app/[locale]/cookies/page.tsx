@@ -13,7 +13,7 @@ export async function generateMetadata({
 
   return {
     title: dict.legal.cookies.title,
-    alternates: buildAlternates("/cookie-uri", locale),
+    alternates: buildAlternates("/cookies", locale),
   };
 }
 

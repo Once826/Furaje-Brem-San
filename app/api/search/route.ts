@@ -34,7 +34,7 @@ export async function GET(request: NextRequest) {
   const results = matches.slice(0, MAX_RESULTS).map((product) => {
     const description = product.description[locale].replace(/\s+/g, " ").trim();
     return {
-      id: product.id,
+      slug: product.slug,
       name: product.name[locale],
       description:
         description.length > DESCRIPTION_PREVIEW_LENGTH

@@ -41,7 +41,7 @@ export default function CookieConsentBanner({
         <p className="text-sm text-[var(--color-text)]">
           {t.message}{" "}
           <Link
-            href={`/${locale}/cookie-uri`}
+            href={`/${locale}/cookies`}
             className="font-semibold text-[var(--color-primary)] hover:underline"
           >
             {t.privacyLinkLabel}

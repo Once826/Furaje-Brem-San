@@ -15,7 +15,7 @@ export async function generateMetadata({
   return {
     title: dict.distributor.title,
     description: dict.distributor.subtitle,
-    alternates: buildAlternates("/distribuitor", locale),
+    alternates: buildAlternates("/distributors", locale),
   };
 }
 

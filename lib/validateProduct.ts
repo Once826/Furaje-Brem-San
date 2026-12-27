@@ -34,7 +34,7 @@ export function parseProductInput(body: unknown): {
   if (
     !Array.isArray(packageSizes) ||
     packageSizes.length === 0 ||
-    packageSizes.some((s) => typeof s !== "string" || s.trim() === "")
+    packageSizes.some((s) => !isLocalizedText(s) || !s.ro.trim() || !s.hu.trim())
   ) {
     return { error: "Ambalaj invalid." };
   }
@@ -49,12 +49,19 @@ export function parseProductInput(body: unknown): {
   }
 
   const brand = b.brand;
-  if (brand !== undefined && brand !== null && typeof brand !== "string") {
+  if (brand !== undefined && brand !== null && !isLocalizedText(brand)) {
     return { error: "Brand invalid." };
+  }
+  if (
+    isLocalizedText(brand) &&
+    Boolean(brand.ro.trim()) !== Boolean(brand.hu.trim())
+  ) {
+    return { error: "Brandul trebuie completat în ambele limbi sau lăsat gol." };
   }
 
   const name = b.name as Record<string, unknown> | undefined;
   const description = b.description as Record<string, unknown> | undefined;
+  const slug = b.slug;
   if (
     !name ||
     typeof name.ro !== "string" ||
@@ -63,19 +70,21 @@ export function parseProductInput(body: unknown): {
     name.hu.trim() === "" ||
     !description ||
     typeof description.ro !== "string" ||
-    typeof description.hu !== "string"
+    typeof description.hu !== "string" ||
+    typeof slug !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)
   ) {
     return { error: "Nume sau descriere invalidă." };
   }
 
-  const trimmedBrand =
-    typeof brand === "string" && brand.trim() !== "" ? brand.trim() : undefined;
+  const trimmedBrand = isLocalizedText(brand) && (brand.ro.trim() || brand.hu.trim())
+    ? { ro: brand.ro.trim(), hu: brand.hu.trim() } : undefined;
 
   return {
     data: {
+      slug,
       category: category as Category,
       targetAnimals: targetAnimals as TargetAnimal[],
-      packageSizes: (packageSizes as string[]).map((s) => s.trim()),
+      packageSizes: (packageSizes as { ro: string; hu: string }[]).map((s) => ({ ro: s.ro.trim(), hu: s.hu.trim() })),
       images: images as string[],
       brand: trimmedBrand,
       featured: Boolean(b.featured),
@@ -86,4 +95,10 @@ export function parseProductInput(body: unknown): {
       },
     },
   };
+}
+
+function isLocalizedText(value: unknown): value is { ro: string; hu: string } {
+  return typeof value === "object" && value !== null &&
+    typeof (value as Record<string, unknown>).ro === "string" &&
+    typeof (value as Record<string, unknown>).hu === "string";
 }

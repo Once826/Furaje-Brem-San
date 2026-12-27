@@ -20,7 +20,7 @@ export default function ProductCard({
 
   return (
     <div className="card flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-md">
-      <Link href={`/${locale}/produse/${product.id}`} className="flex flex-1 flex-col">
+      <Link href={`/${locale}/products/${product.slug}`} className="flex flex-1 flex-col">
         <div className="relative h-[220px] bg-white p-4">
           <Image
             src={product.images[0] ?? "/images/products/placeholder-concentrat.svg"}
@@ -46,7 +46,7 @@ export default function ProductCard({
             {description}
           </p>
           <p className="mt-auto pt-2 text-xs font-semibold text-[var(--color-text-muted)]">
-            {dict.products.packagingLabel}: {product.packageSizes.join(" / ")}
+            {dict.products.packagingLabel}: {product.packageSizes.map((s) => s[locale]).join(" / ")}
           </p>
         </div>
       </Link>

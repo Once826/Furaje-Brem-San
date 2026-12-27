@@ -35,14 +35,14 @@ export default function Header({
 
         <nav className="hidden flex-1 flex-wrap items-center justify-center gap-x-5 gap-y-1 md:flex">
           <NavLink href={`/${locale}`}>{dict.nav.home}</NavLink>
-          <NavLink href={`/${locale}/produse`}>{dict.nav.products}</NavLink>
+          <NavLink href={`/${locale}/products`}>{dict.nav.products}</NavLink>
           <NavLink href={`/${locale}#despre-noi`}>{dict.nav.about}</NavLink>
           <NavLink href={`/${locale}#contact`}>{dict.nav.contact}</NavLink>
         </nav>
 
         <div className="ml-auto flex flex-shrink-0 items-center gap-2 sm:gap-3">
           <Link
-            href={`/${locale}/distribuitor`}
+            href={`/${locale}/distributors`}
             className="rounded-full bg-[var(--color-secondary)] px-3 py-2 text-xs font-semibold whitespace-nowrap text-white transition-colors hover:bg-[var(--color-secondary-hover)] sm:px-4 sm:text-sm"
           >
             {dict.nav.ctaOffer}
@@ -83,7 +83,7 @@ export default function Header({
           <NavLink href={`/${locale}`} className="block w-full pt-2">
             {dict.nav.home}
           </NavLink>
-          <NavLink href={`/${locale}/produse`} className="block w-full pt-2">
+          <NavLink href={`/${locale}/products`} className="block w-full pt-2">
             {dict.nav.products}
           </NavLink>
           <NavLink href={`/${locale}#despre-noi`} className="block w-full pt-2">

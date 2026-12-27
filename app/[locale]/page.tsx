@@ -42,7 +42,7 @@ export default async function HomePage({
               {dict.home.heroSubtitle}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <Link href={`/${locale}/distribuitor`} className="btn-primary">
+              <Link href={`/${locale}/distributors`} className="btn-primary">
                 {dict.home.heroCtaPrimary}
               </Link>
               <a href="#catalog" className="btn-outline">
@@ -103,7 +103,7 @@ export default async function HomePage({
           </div>
           <div className="mt-8 text-center">
             <Link
-              href={`/${locale}/produse`}
+              href={`/${locale}/products`}
               className="font-semibold text-[var(--color-primary)] hover:text-[var(--color-secondary)] hover:underline"
             >
               {dict.home.featuredSeeAll} →

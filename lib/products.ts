@@ -44,8 +44,14 @@ export async function getProductById(id: string): Promise<Product | null> {
   return products.find((p) => p.id === id) ?? null;
 }
 
+export async function getProductBySlug(slug: string): Promise<Product | null> {
+  const products = await readRaw();
+  return products.find((p) => p.slug === slug) ?? null;
+}
+
 export async function createProduct(input: ProductInput): Promise<Product> {
   const products = await readRaw();
+  if (products.some((p) => p.slug === input.slug)) throw new Error("Slug already exists");
   const now = new Date().toISOString();
   const product: Product = {
     ...input,
@@ -65,6 +71,7 @@ export async function updateProduct(
   const products = await readRaw();
   const index = products.findIndex((p) => p.id === id);
   if (index === -1) return null;
+  if (products.some((p) => p.id !== id && p.slug === input.slug)) throw new Error("Slug already exists");
   const updated: Product = {
     ...products[index],
     ...input,

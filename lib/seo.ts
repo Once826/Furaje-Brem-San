@@ -5,7 +5,7 @@ export const SITE_NAME = "Furaje Brem";
 
 /**
  * Builds `alternates` metadata (canonical + hreflang) for a given locale-less
- * path (e.g. "" for home, "/produse", "/produse/123").
+ * path (e.g. "" for home, "/products", "/products/protamino-classico").
  */
 export function buildAlternates(path: string, locale: Locale) {
   const languages: Record<string, string> = {};

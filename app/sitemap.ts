@@ -5,11 +5,11 @@ import { getAllProducts } from "@/lib/products";
 
 const STATIC_PATHS = [
   { path: "", priority: 1, changeFrequency: "weekly" as const },
-  { path: "/produse", priority: 0.9, changeFrequency: "weekly" as const },
-  { path: "/distribuitor", priority: 0.8, changeFrequency: "monthly" as const },
-  { path: "/termeni", priority: 0.3, changeFrequency: "yearly" as const },
-  { path: "/confidentialitate", priority: 0.3, changeFrequency: "yearly" as const },
-  { path: "/cookie-uri", priority: 0.3, changeFrequency: "yearly" as const },
+  { path: "/products", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/distributors", priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "/terms", priority: 0.3, changeFrequency: "yearly" as const },
+  { path: "/privacy", priority: 0.3, changeFrequency: "yearly" as const },
+  { path: "/cookies", priority: 0.3, changeFrequency: "yearly" as const },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -32,13 +32,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const productEntries: MetadataRoute.Sitemap = products.flatMap((product) =>
     LOCALES.map((locale) => ({
-      url: `${SITE_URL}/${locale}/produse/${product.id}`,
+      url: `${SITE_URL}/${locale}/products/${product.slug}`,
       lastModified: product.updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.7,
       alternates: {
         languages: Object.fromEntries(
-          LOCALES.map((l) => [l, `${SITE_URL}/${l}/produse/${product.id}`])
+          LOCALES.map((l) => [l, `${SITE_URL}/${l}/products/${product.slug}`])
         ),
       },
     }))

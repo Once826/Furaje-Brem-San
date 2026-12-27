@@ -40,12 +40,12 @@ export default async function AdminDashboardPage() {
                   {product.name.ro}
                 </td>
                 <td className="px-4 py-3 text-[var(--color-text-muted)]">{product.category}</td>
-                <td className="px-4 py-3 text-[var(--color-text-muted)]">{product.brand ?? "—"}</td>
+                <td className="px-4 py-3 text-[var(--color-text-muted)]">{product.brand?.ro || "—"}</td>
                 <td className="px-4 py-3 text-[var(--color-text-muted)]">
                   {product.targetAnimals.join(", ")}
                 </td>
                 <td className="px-4 py-3 text-[var(--color-text-muted)]">
-                  {product.packageSizes.join(", ")}
+                  {product.packageSizes.map((s) => s.ro).join(", ")}
                 </td>
                 <td className="px-4 py-3 text-[var(--color-text-muted)]">
                   {product.featured ? "Da" : "Nu"}

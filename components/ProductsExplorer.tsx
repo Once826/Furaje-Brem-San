@@ -36,17 +36,17 @@ export default function ProductsExplorer({
 
   const availablePackageSizes = useMemo(() => {
     const sizes = new Set<string>();
-    products.forEach((p) => p.packageSizes.forEach((s) => sizes.add(s)));
+    products.forEach((p) => p.packageSizes.forEach((s) => sizes.add(s[locale])));
     return Array.from(sizes).sort();
-  }, [products]);
+  }, [products, locale]);
 
   const availableBrands = useMemo(() => {
     const values = new Set<string>();
     products.forEach((p) => {
-      if (p.brand) values.add(p.brand);
+      if (p.brand?.[locale]) values.add(p.brand[locale]);
     });
     return Array.from(values).sort();
-  }, [products]);
+  }, [products, locale]);
 
   const filtered = useMemo(() => {
     return products.filter((p) => {
@@ -56,14 +56,14 @@ export default function ProductsExplorer({
         return false;
       if (
         packageSizes.length > 0 &&
-        !p.packageSizes.some((s) => packageSizes.includes(s))
+        !p.packageSizes.some((s) => packageSizes.includes(s[locale]))
       )
         return false;
-      if (brands.length > 0 && (!p.brand || !brands.includes(p.brand)))
+      if (brands.length > 0 && (!p.brand?.[locale] || !brands.includes(p.brand[locale])))
         return false;
       return true;
     });
-  }, [products, categories, animals, packageSizes, brands]);
+  }, [products, categories, animals, packageSizes, brands, locale]);
 
   function resetFilters() {
     setCategories([]);

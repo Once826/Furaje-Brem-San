@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 
 type SearchResult = {
-  id: string;
+  slug: string;
   name: string;
   description: string;
   image: string;
@@ -103,7 +103,7 @@ export default function SearchBar({
             results.map((result) => (
               <Link
                 key={result.id}
-                href={`/${locale}/produse/${result.id}`}
+                href={`/${locale}/products/${result.slug}`}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-3 border-b border-[var(--color-border)] px-4 py-2 last:border-b-0 hover:bg-[var(--color-background)]"
               >

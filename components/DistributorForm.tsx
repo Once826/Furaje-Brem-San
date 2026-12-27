@@ -120,7 +120,7 @@ export default function DistributorForm({
         <label htmlFor="gdpr-consent" className="text-sm text-[var(--color-text-muted)]">
           {t.gdprLabel}{" "}
           <Link
-            href={`/${locale}/confidentialitate`}
+            href={`/${locale}/privacy`}
             className="font-semibold text-[var(--color-primary)] hover:underline"
           >
             {t.gdprLinkLabel}

@@ -5,13 +5,22 @@
       "pasari"
     ],
     "packageSizes": [
-      "25 Kg",
-      "5 Kg"
+      {
+        "ro": "25 Kg",
+        "hu": "25 Kg"
+      },
+      {
+        "ro": "5 Kg",
+        "hu": "5 Kg"
+      }
     ],
     "images": [
       "/images/products/824c42d0-ca1f-469d-9946-a0cf47594331.webp"
     ],
-    "brand": "Sano",
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
     "featured": false,
     "name": {
       "ro": "Protamino Classico",
@@ -19,11 +28,12 @@
     },
     "description": {
       "ro": "Protamino Classico® - Amestec proteic cu coccidiostatic\n\nConcentrat proteic pentru pui Broiler şi puicuţe de înlocuire\n\n \nEfectele Protamino Classico®\n\nsistem imunitar stabil\nconsistenţă ideală a fecalelor\ncreştere mai bună\nanimale sănătoase\no mai bună conversie a furajului \npenaj bun\n\nCaracteristicile produselor\n\n- şrot de soia HP ca sursă de proteină uşor digestibilă pentru o conversie bună a furajului \n- lizină, metionină, treonină şi triptofan în combinaţie optimă pentru creşterea calităţii proteinei din furaj şi pentru stimularea creşterii şi a performanţei \n- vitamin E şi seleniu întăresc sistemul imunitar şi stimulează creşterea masei musculare  \n- biotină pentru piele sănătoasă şi penaj frumos                                                                 \n- complex de vitamina B şi colină susţin metabolismul proteic şi energetic îmbunătăţind astfel creşterea şi conversia furajului \n- vitamina D şi o combinaţie optimă de calciu şi fosfor pentru oase stabile şi creştere bună \n- Clinacox pentru prevenirea coccidiozei \n\n\nMod de folosire\n\nDozarea Protamino Classico®\nAmestecaţi 20-40 % Protamino Classico® în raţia zilnică optimizată de consultantul Dvs. Sano, a Broilerilor sau puicuţelor de înlocuire în funcţie de greutatea şi de vârsta acestora.",
-      "hu": "Protamino Classico® - Amestec proteic cu coccidiostatic\n\nConcentrat proteic pentru pui Broiler şi puicuţe de înlocuire\n\n \nEfectele Protamino Classico®\n\nsistem imunitar stabil\nconsistenţă ideală a fecalelor\ncreştere mai bună\nanimale sănătoase\no mai bună conversie a furajului \npenaj bun\n\nCaracteristicile produselor\n\n- şrot de soia HP ca sursă de proteină uşor digestibilă pentru o conversie bună a furajului \n- lizină, metionină, treonină şi triptofan în combinaţie optimă pentru creşterea calităţii proteinei din furaj şi pentru stimularea creşterii şi a performanţei \n- vitamin E şi seleniu întăresc sistemul imunitar şi stimulează creşterea masei musculare  \n- biotină pentru piele sănătoasă şi penaj frumos                                                                 \n- complex de vitamina B şi colină susţin metabolismul proteic şi energetic îmbunătăţind astfel creşterea şi conversia furajului \n- vitamina D şi o combinaţie optimă de calciu şi fosfor pentru oase stabile şi creştere bună \n- Clinacox pentru prevenirea coccidiozei \n\n\nMod de folosire\n\nDozarea Protamino Classico®\nAmestecaţi 20-40 % Protamino Classico® în raţia zilnică optimizată de consultantul Dvs. Sano, a Broilerilor sau puicuţelor de înlocuire în funcţie de greutatea şi de vârsta acestora."
+      "hu": "Protamino Classico® – fehérjekeverék kokcidiosztatikummal\n\nFehérjekoncentrátum brojlerek és tenyészjércék számára\n\nA Protamino Classico® hatásai\n\nstabil immunrendszer\nideális bélsárállag\njobb növekedés\negészséges állatok\njobb takarmányértékesítés\nszép tollazat\n\nA termék jellemzői\n\n- HP szójadara mint könnyen emészthető fehérjeforrás a jó takarmányértékesítésért\n- lizin, metionin, treonin és triptofán optimális kombinációja a takarmány fehérjeminőségének javítására, valamint a növekedés és a teljesítmény támogatására\n- az E-vitamin és a szelén erősíti az immunrendszert és támogatja az izomtömeg növekedését\n- biotin az egészséges bőrért és a szép tollazatért\n- a B-vitamin-komplex és a kolin támogatja a fehérje- és energia-anyagcserét, ezáltal javítja a növekedést és a takarmányértékesítést\n- D-vitamin, valamint a kalcium és a foszfor optimális kombinációja az erős csontozatért és a jó növekedésért\n- Clinacox a kokcidiózis megelőzésére\n\nFelhasználás\n\nA Protamino Classico® adagolása\nKeverjen 20–40% Protamino Classico®-t a Sano szaktanácsadója által az állatok testsúlya és életkora alapján összeállított napi takarmányadagba, brojlerek vagy tenyészjércék számára."
     },
     "id": "74cc1741-63c6-4f98-9722-47f86cb7ba76",
     "createdAt": "2026-08-03T10:53:32.189Z",
-    "updatedAt": "2026-08-03T10:55:06.924Z"
+    "updatedAt": "2026-08-03T10:55:06.924Z",
+    "slug": "protamino-classico"
   },
   {
     "category": "concentrat",
@@ -31,13 +41,22 @@
       "pasari"
     ],
     "packageSizes": [
-      "25 Kg",
-      "5 Kg"
+      {
+        "ro": "25 Kg",
+        "hu": "25 Kg"
+      },
+      {
+        "ro": "5 Kg",
+        "hu": "5 Kg"
+      }
     ],
     "images": [
       "/images/products/6aac646b-3679-4997-baf2-7542f991c54d.webp"
     ],
-    "brand": "Sano",
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
     "featured": true,
     "name": {
       "ro": "Protamino Fino",
@@ -45,11 +64,12 @@
     },
     "description": {
       "ro": "Protamino Fino este un concentrat profesional special dezvoltat pentru toate tipurile de pasari cu un supliment alimentar bogat in proteine pentru pasari.\n\n\nEfectele Protamino Fino\n    * sistem imunitar stabil\n    * consistenta ideala a fecalelor\n    * crestere mai buna\n    * animale sanatoase\n    * o mai buna conversie a furajului\n    * penaj bun\n\nCaracteristicile produselor\n    * srot de soia HP ca sursa de proteina usor digestibila pentru o conversie buna a furajului\n    * lizina, metionina, treonina si triptofan in combinatie optima pentru cresterea calitatii proteinei din furaj si pentru stimularea cresterii si a performantei\n    * vitamin E si seleniu intaresc sistemul imunitar si stimuleaza cresterea masei musculare\n    * biotina pentru piele sanatoasa si penaj frumos\n    * complex de vitamina B si colina sustin metabolismul proteic si energetic imbunatatind astfel cresterea si conversia furajului\n    * vitamina D si o combinatie optima de calciu si fosfor pentru oase stabile si crestere buna\n\nMod de folosire\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate fi administrat in procent de pana la 20-33% in ratia zilnica.",
-      "hu": "Protamino Fino este un concentrat profesional special dezvoltat pentru toate tipurile de pasari cu un supliment alimentar bogat in proteine pentru pasari.\n\n\nEfectele Protamino Fino\n    * sistem imunitar stabil\n    * consistenta ideala a fecalelor\n    * crestere mai buna\n    * animale sanatoase\n    * o mai buna conversie a furajului\n    * penaj bun\n\nCaracteristicile produselor\n    * srot de soia HP ca sursa de proteina usor digestibila pentru o conversie buna a furajului\n    * lizina, metionina, treonina si triptofan in combinatie optima pentru cresterea calitatii proteinei din furaj si pentru stimularea cresterii si a performantei\n    * vitamin E si seleniu intaresc sistemul imunitar si stimuleaza cresterea masei musculare\n    * biotina pentru piele sanatoasa si penaj frumos\n    * complex de vitamina B si colina sustin metabolismul proteic si energetic imbunatatind astfel cresterea si conversia furajului\n    * vitamina D si o combinatie optima de calciu si fosfor pentru oase stabile si crestere buna\n\nMod de folosire\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate fi administrat in procent de pana la 20-33% in ratia zilnica."
+      "hu": "A Protamino Fino egy professzionális koncentrátum, amelyet kifejezetten mindenféle baromfi számára fejlesztettek ki, fehérjében gazdag takarmány-kiegészítőként.\n\nA Protamino Fino hatásai\n    * stabil immunrendszer\n    * ideális bélsárállag\n    * jobb növekedés\n    * egészséges állatok\n    * jobb takarmányértékesítés\n    * szép tollazat\n\nA termék jellemzői\n    * HP szójadara mint könnyen emészthető fehérjeforrás a jó takarmányértékesítésért\n    * lizin, metionin, treonin és triptofán optimális kombinációja a takarmány fehérjeminőségének javítására, valamint a növekedés és a teljesítmény támogatására\n    * az E-vitamin és a szelén erősíti az immunrendszert és támogatja az izomtömeg növekedését\n    * biotin az egészséges bőrért és a szép tollazatért\n    * a B-vitamin-komplex és a kolin támogatja a fehérje- és energia-anyagcserét, ezáltal javítja a növekedést és a takarmányértékesítést\n    * D-vitamin, valamint a kalcium és a foszfor optimális kombinációja az erős csontozatért és a jó növekedésért\n\nFelhasználás\nA magas adalékanyag-tartalom miatt ez a kiegészítő takarmány a napi takarmányadag legfeljebb 20–33%-ában adagolható."
     },
     "id": "8d70a1ab-0c1a-4271-8cce-1df1eb63a7bc",
     "createdAt": "2026-08-03T11:02:44.770Z",
-    "updatedAt": "2026-08-03T11:02:44.770Z"
+    "updatedAt": "2026-08-03T11:02:44.770Z",
+    "slug": "protamino-fino"
   },
   {
     "category": "concentrat",
@@ -57,13 +77,22 @@
       "porci-scroafe"
     ],
     "packageSizes": [
-      "25 Kg",
-      "5 Kg"
+      {
+        "ro": "25 Kg",
+        "hu": "25 Kg"
+      },
+      {
+        "ro": "5 Kg",
+        "hu": "5 Kg"
+      }
     ],
     "images": [
       "/images/products/1aff27a3-471c-453f-90bc-9f5cb18f8c97.webp"
     ],
-    "brand": "Sano",
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
     "featured": true,
     "name": {
       "ro": "Protamino Piggi",
@@ -71,11 +100,12 @@
     },
     "description": {
       "ro": "Sano Protamino Piggi este un concentrat profesional special dezvoltat pentru purcei de pana la varsta de 12 saptamani.\n\nCARACTERISTICILE PRODUSELOR\n    * AromiSan pentru pofta permanenta de mancare \n    * Aminograma ideala cu proteine superioare si aminoacizi precum lizina, metionina si treonina pentru o calitate optima si pentru evitarea supra-proteinizarii\n    * Capacitate redusa de legare a acizilor prin prezenta necesarului de calciu si fosfor si o sursa importanta de calciu si fosfor\n    * O combinatie de vitamine si oligoelemente selectate pentru stimularea metabolismului si pentru amplificarea rezistentei  \n    * Fitaza pentru o valorificare superioara a fosforului, calciului si a oligoelementelor din furaj si pentru reducerea capacitatii legarii acizilor\n    * StabiloSan® pentru un potential productiv ridicat si pentru o inima puternica\n    * SangroSan® pentru un mediu digestiv ideal\n    * SanAmin® pentru masa musculara\n\nEfectele Protamino Piggi\n    * Are un gust bun si este foarte bine tolerat \n    * Stimuleaza digestia purceilor\n    * Intareste rezistenta purceilor si le fortifica sanatatea si vitalitatea\n    * Stimuleaza sporul mediu zilnic\n    * Imbunatateste valorificarea furajului\n    * Ajuta la obtinerea unor purcei de calitate cu un ritm egal de crestere\n    * Asigura o musculatura frumoasa si echilibrata\n\nMOD DE FOLOSIRE\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate administrat doar la purcei, in procent de pana la 20% din ratia zilnica, pana la varsta de 12 saptamani.\n20% in uruiala(porumb - 50%, grau- 20%, orz - 20%) PR.41%",
-      "hu": "Sano Protamino Piggi este un concentrat profesional special dezvoltat pentru purcei de pana la varsta de 12 saptamani.\n\nCARACTERISTICILE PRODUSELOR\n    * AromiSan pentru pofta permanenta de mancare \n    * Aminograma ideala cu proteine superioare si aminoacizi precum lizina, metionina si treonina pentru o calitate optima si pentru evitarea supra-proteinizarii\n    * Capacitate redusa de legare a acizilor prin prezenta necesarului de calciu si fosfor si o sursa importanta de calciu si fosfor\n    * O combinatie de vitamine si oligoelemente selectate pentru stimularea metabolismului si pentru amplificarea rezistentei  \n    * Fitaza pentru o valorificare superioara a fosforului, calciului si a oligoelementelor din furaj si pentru reducerea capacitatii legarii acizilor\n    * StabiloSan® pentru un potential productiv ridicat si pentru o inima puternica\n    * SangroSan® pentru un mediu digestiv ideal\n    * SanAmin® pentru masa musculara\n\nEfectele Protamino Piggi\n    * Are un gust bun si este foarte bine tolerat \n    * Stimuleaza digestia purceilor\n    * Intareste rezistenta purceilor si le fortifica sanatatea si vitalitatea\n    * Stimuleaza sporul mediu zilnic\n    * Imbunatateste valorificarea furajului\n    * Ajuta la obtinerea unor purcei de calitate cu un ritm egal de crestere\n    * Asigura o musculatura frumoasa si echilibrata\n\nMOD DE FOLOSIRE\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate administrat doar la purcei, in procent de pana la 20% din ratia zilnica, pana la varsta de 12 saptamani.\n20% in uruiala(porumb - 50%, grau- 20%, orz - 20%) PR.41%"
+      "hu": "A Sano Protamino Piggi professzionális koncentrátum, amelyet kifejezetten legfeljebb 12 hetes malacok számára fejlesztettek ki.\n\nA TERMÉK JELLEMZŐI\n    * AromiSan az állandó étvágyért\n    * ideális aminosav-összetétel kiváló minőségű fehérjékkel és olyan aminosavakkal, mint a lizin, a metionin és a treonin; az optimális minőségért és a túlzott fehérjebevitel elkerüléséért\n    * alacsony savmegkötő képesség a megfelelő kalcium- és foszfortartalomnak köszönhetően, emellett fontos kalcium- és foszforforrás\n    * gondosan kiválasztott vitaminok és nyomelemek kombinációja az anyagcsere támogatására és az ellenálló képesség fokozására\n    * fitáz a takarmány foszforának, kalciumának és nyomelemeinek jobb hasznosulásáért, valamint a savmegkötő képesség csökkentéséért\n    * StabiloSan® a magas termelési potenciálért és az erős szívért\n    * SangroSan® az ideális emésztőrendszeri környezetért\n    * SanAmin® az izomtömegért\n\nA Protamino Piggi hatásai\n    * ízletes és nagyon jól tolerálható\n    * támogatja a malacok emésztését\n    * erősíti a malacok ellenálló képességét, egészségét és vitalitását\n    * támogatja az átlagos napi súlygyarapodást\n    * javítja a takarmány hasznosulását\n    * segíti az egyenletesen növekvő, jó minőségű malacok nevelését\n    * szép és kiegyensúlyozott izomzat kialakulását támogatja\n\nFELHASZNÁLÁS\nA magas adalékanyag-tartalom miatt ez a kiegészítő takarmány kizárólag malacoknak adható, a napi takarmányadag legfeljebb 20%-ában, 12 hetes korig.\n20% a dara-keverékben (kukorica – 50%, búza – 20%, árpa – 20%), PR.41%"
     },
     "id": "21239485-f06e-47fb-b4bb-83f4e01ff885",
     "createdAt": "2026-08-03T11:09:38.589Z",
-    "updatedAt": "2026-08-03T11:09:38.589Z"
+    "updatedAt": "2026-08-03T11:09:38.589Z",
+    "slug": "protamino-piggi"
   },
   {
     "category": "concentrat",
@@ -83,13 +113,22 @@
       "porci-scroafe"
     ],
     "packageSizes": [
-      "25 Kg",
-      "5 Kg"
+      {
+        "ro": "25 Kg",
+        "hu": "25 Kg"
+      },
+      {
+        "ro": "5 Kg",
+        "hu": "5 Kg"
+      }
     ],
     "images": [
       "/images/products/f08f9766-87e2-40a5-a2c0-5de46273d0f6.webp"
     ],
-    "brand": "Sano",
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
     "featured": true,
     "name": {
       "ro": "Protamino Premium",
@@ -97,10 +136,11 @@
     },
     "description": {
       "ro": "Sano Concentrat Porci Protamino Premium este un amestec valoros de vitamine si substante active pentru cresterea  rezistentei si stimularea proceselor metabolice din organism.\n\nEFECTELE PROTAMINO PREMIUM\n    * Amplifica absorbtia furajului\n    * Stimuleaza cresterea zilnica in greutate\n    * Imbunatateste valorificarea furajului\n    * Asigura o musculatura frumoasa si echilibrata\n    * O calitate superioara la sacrificare\n\nCARACTERISTICI PROTAMINO PREMIUM\n    * AromiSan® pentru apetit constant\n    * Aminoacizi optim proportionati si proteina vegetala din cea mai fina pentru evitarea supra-proteinizarii\n    * Vitamina E pentru stimularea cresterii si fortificarea musculaturii cordului (previne stopul cardiac)\n    * Componente minerale usor digerabile cu capacitate redusa de legare a acizilor\n    * Fitaza pentru o valorificare superioara a fosforului, calciului si oligoelementelor din furaj si pentru reducerea    \n      capacitatii de legare a acizilor\n    * Un amestec valoros de vitamine si substante active pentru cresterea rezistentei si stimularea proceselor       metabolice din organism\n    * StabiloSan® pentru un potential productiv ridicat si pentru o inima puternica\n    * SanAmin® pentru depuneri rapide de carne\n \nMOD DE FOLOSIRE PROTAMINO PREMIUM\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate administrat doar la porci in procent de pana la 20% din ratia zilnica.\n20% in uruiala (porumb 50%, 20%-grau, 10% orz ), PR.37%",
-      "hu": "Sano Concentrat Porci Protamino Premium este un amestec valoros de vitamine si substante active pentru cresterea  rezistentei si stimularea proceselor metabolice din organism.\n\nEFECTELE PROTAMINO PREMIUM\n    * Amplifica absorbtia furajului\n    * Stimuleaza cresterea zilnica in greutate\n    * Imbunatateste valorificarea furajului\n    * Asigura o musculatura frumoasa si echilibrata\n    * O calitate superioara la sacrificare\n\nCARACTERISTICI PROTAMINO PREMIUM\n    * AromiSan® pentru apetit constant\n    * Aminoacizi optim proportionati si proteina vegetala din cea mai fina pentru evitarea supra-proteinizarii\n    * Vitamina E pentru stimularea cresterii si fortificarea musculaturii cordului (previne stopul cardiac)\n    * Componente minerale usor digerabile cu capacitate redusa de legare a acizilor\n    * Fitaza pentru o valorificare superioara a fosforului, calciului si oligoelementelor din furaj si pentru reducerea    \n      capacitatii de legare a acizilor\n    * Un amestec valoros de vitamine si substante active pentru cresterea rezistentei si stimularea proceselor       metabolice din organism\n    * StabiloSan® pentru un potential productiv ridicat si pentru o inima puternica\n    * SanAmin® pentru depuneri rapide de carne\n \nMOD DE FOLOSIRE PROTAMINO PREMIUM\nDatorita continutului ridicat de adaosuri, acest furaj de completare poate administrat doar la porci in procent de pana la 20% din ratia zilnica.\n20% in uruiala (porumb 50%, 20%-grau, 10% orz ), PR.37%"
+      "hu": "A Sano Protamino Premium sertéstakarmány értékes vitaminok és hatóanyagok keveréke, amely támogatja az ellenálló képességet és a szervezet anyagcsere-folyamatait.\n\nA PROTAMINO PREMIUM HATÁSAI\n    * fokozza a takarmányfelvételt\n    * támogatja a napi súlygyarapodást\n    * javítja a takarmány hasznosulását\n    * szép és kiegyensúlyozott izomzat kialakulását támogatja\n    * jobb minőséget biztosít vágáskor\n\nA PROTAMINO PREMIUM JELLEMZŐI\n    * AromiSan® az állandó étvágyért\n    * optimális arányú aminosavak és kiváló minőségű növényi fehérje a túlzott fehérjebevitel elkerülésére\n    * E-vitamin a növekedés támogatására és a szívizom erősítésére (megelőzi a szívleállást)\n    * könnyen emészthető ásványi összetevők, alacsony savmegkötő képességgel\n    * fitáz a takarmány foszforának, kalciumának és nyomelemeinek jobb hasznosulásáért, valamint a savmegkötő képesség csökkentéséért\n    * értékes vitaminok és hatóanyagok keveréke az ellenálló képesség fokozására és a szervezet anyagcsere-folyamatainak támogatására\n    * StabiloSan® a magas termelési potenciálért és az erős szívért\n    * SanAmin® a gyors húsbeépülésért\n\nA PROTAMINO PREMIUM FELHASZNÁLÁSA\nA magas adalékanyag-tartalom miatt ez a kiegészítő takarmány kizárólag sertéseknek adható, a napi takarmányadag legfeljebb 20%-ában.\n20% a dara-keverékben (kukorica 50%, búza 20%, árpa 10%), PR.37%"
     },
     "id": "a7d3e29d-61ec-48ce-86b1-e4aa56336a71",
     "createdAt": "2026-08-03T11:20:28.094Z",
-    "updatedAt": "2026-08-03T11:20:28.094Z"
+    "updatedAt": "2026-08-03T11:20:28.094Z",
+    "slug": "protamino-premium"
   }
 ]
