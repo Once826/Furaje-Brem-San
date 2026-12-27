@@ -8,10 +8,12 @@ export default function ProductCard({
   product,
   locale,
   dict,
+  returnHref,
 }: {
   product: Product;
   locale: Locale;
   dict: Dictionary;
+  returnHref?: string;
 }) {
   const name = product.name[locale];
   const description = product.description[locale];
@@ -20,7 +22,12 @@ export default function ProductCard({
 
   return (
     <div className="card flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-md">
-      <Link href={`/${locale}/products/${product.slug}`} className="flex flex-1 flex-col">
+      <Link
+        href={returnHref
+          ? `/${locale}/products/${product.slug}?${new URLSearchParams({ returnTo: returnHref }).toString()}`
+          : `/${locale}/products/${product.slug}`}
+        className="flex flex-1 flex-col"
+      >
         <div className="relative h-[220px] bg-white p-4">
           <Image
             src={product.images[0] ?? "/images/products/placeholder-concentrat.svg"}

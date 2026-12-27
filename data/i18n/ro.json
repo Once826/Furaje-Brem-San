@@ -95,6 +95,22 @@
       },
       "submit": "Trimite Cererea",
       "close": "Închide"
+    },
+    "pagination": {
+      "pageSize": "Produse pe pagină",
+      "showing": "Afișare",
+      "of": "din",
+      "previous": "Anterior",
+      "next": "Următor",
+      "navigation": "Navigare pagini",
+      "loadMore": "Încarcă mai multe"
+    },
+    "sort": {
+      "label": "Sortare",
+      "nameAsc": "Nume: A–Z",
+      "nameDesc": "Nume: Z–A",
+      "newest": "Cele mai noi",
+      "oldest": "Cele mai vechi"
     }
   },
   "productDetail": {

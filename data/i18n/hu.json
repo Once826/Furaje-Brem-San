@@ -95,6 +95,22 @@
       },
       "submit": "Kérés Elküldése",
       "close": "Bezárás"
+    },
+    "pagination": {
+      "pageSize": "Termék oldalanként",
+      "showing": "Megjelenítve",
+      "of": "/",
+      "previous": "Előző",
+      "next": "Következő",
+      "navigation": "Oldalak közötti navigáció",
+      "loadMore": "Továbbiak betöltése"
+    },
+    "sort": {
+      "label": "Rendezés",
+      "nameAsc": "Név: A–Z",
+      "nameDesc": "Név: Z–A",
+      "newest": "Legújabbak",
+      "oldest": "Legrégebbiek"
     }
   },
   "productDetail": {

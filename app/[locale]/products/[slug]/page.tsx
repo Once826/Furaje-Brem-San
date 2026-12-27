@@ -35,10 +35,13 @@ export async function generateMetadata({
 
 export default async function ProductDetailPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ locale: string; slug: string }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const { locale: rawLocale, slug } = await params;
+  const query = await searchParams;
   const locale: Locale = isLocale(rawLocale) ? rawLocale : "ro";
   const dict = getDictionary(locale);
   const product = await getProductBySlug(slug);
@@ -51,6 +54,10 @@ export default async function ProductDetailPage({
 
   const name = product.name[locale];
   const description = product.description[locale];
+  const requestedReturnTo = Array.isArray(query.returnTo) ? query.returnTo[0] : query.returnTo;
+  const backHref = requestedReturnTo?.startsWith(`/${locale}/products?`)
+    ? requestedReturnTo
+    : `/${locale}/products`;
   const categoryLabel = dict.categories[product.category];
   const images =
     product.images.length > 0
@@ -79,7 +86,7 @@ export default async function ProductDetailPage({
         }}
       />
       <Link
-        href={`/${locale}/products`}
+        href={backHref}
         className="text-sm font-semibold text-[var(--color-primary)] hover:text-[var(--color-secondary)] hover:underline"
       >
         ← {dict.productDetail.back}
