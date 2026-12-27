@@ -6,12 +6,8 @@
     ],
     "packageSizes": [
       {
-        "ro": "25 Kg",
-        "hu": "25 Kg"
-      },
-      {
-        "ro": "5 Kg",
-        "hu": "5 Kg"
+        "ro": "25 kg",
+        "hu": "25 kg"
       }
     ],
     "images": [
@@ -142,5 +138,1645 @@
     "createdAt": "2026-08-03T11:20:28.094Z",
     "updatedAt": "2026-08-03T11:20:28.094Z",
     "slug": "protamino-premium"
+  },
+  {
+    "slug": "broiler-clinacox",
+    "category": "premix",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 Kg",
+        "hu": "25 Kg"
+      }
+    ],
+    "images": [
+      "/images/products/21bfc953-8fef-4a51-860a-abb54684ec44.png"
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "name": {
+      "ro": "Broiler Clinacox",
+      "hu": "Broiler Clinacox"
+    },
+    "description": {
+      "ro": "Fitaza contribuie la îmbunătățirea valorificării fosforului, calciului, aminoacizilor și oligoelementelor.\n\nAsigură un aport optim de calciu, aminoacizi și oligoelemente.\n\nCombinația specială de vitamine și oligoelemente susține sănătatea și rezistența puilor de carne.\n\nMetionina și lizina îmbunătățesc valoarea biologică a proteinei din furaj și stimulează creșterea.\n\nVitamina E și seleniul susțin sistemul imunitar și dezvoltarea masei musculare.\n\nBiotina contribuie la menținerea sănătății pielii și a penajului.\n\nCombinația optimă de vitamina D, calciu și fosfor asigură dezvoltarea armonioasă a sistemului osos și o creștere eficientă.\n\nClinacox® contribuie la prevenirea coccidiozei.\n\nDin cauza conținutului ridicat de vitamine și oligoelemente, acest furaj complementar se administrează puilor de carne în proporție de maximum 1,5% din rația furajeră.\n\nEste necesară suplimentarea rației cu 1,5% carbonat de calciu.",
+      "hu": "A fitáz hozzájárul a foszfor, a kalcium, az aminosavak és a mikroelemek jobb hasznosulásához.\n\nOptimális kalcium-, aminosav- és mikroelem-ellátást biztosít.\n\nA vitaminok és mikroelemek speciális kombinációja támogatja a brojlercsirkék egészségét és ellenálló képességét.\n\nA metionin és a lizin javítja a takarmányfehérje biológiai értékét, és serkenti a növekedést.\n\nAz E-vitamin és a szelén támogatja az immunrendszert és az izomtömeg fejlődését.\n\nA biotin hozzájárul a bőr és a tollazat egészségének megőrzéséhez.\n\nA D-vitamin, a kalcium és a foszfor optimális kombinációja biztosítja a csontrendszer harmonikus fejlődését és a hatékony növekedést.\n\nA Clinacox® hozzájárul a kokcidiózis megelőzéséhez.\n\nMagas vitamin- és mikroelem-tartalma miatt ezt a kiegészítő takarmányt a brojlerek takarmányadagjának legfeljebb 1,5%-os arányában szabad adagolni.\n\nA takarmányadagot további 1,5% kalcium-karbonáttal kell kiegészíteni."
+    },
+    "id": "85670fc0-a049-4297-b366-c6aaf2a0d71b",
+    "createdAt": "2026-12-27T14:26:03.392Z",
+    "updatedAt": "2026-12-27T14:26:03.392Z"
+  },
+  {
+    "id": "142ae4b2-47f3-4f60-9427-c33f641f48e0",
+    "slug": "poultry-premix-35",
+    "category": "premix",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Poultry-Premix_HU.png"
+    ],
+    "name": {
+      "ro": "Poultry Premix 3.5%",
+      "hu": "Poultry Premix 3.5%"
+    },
+    "description": {
+      "ro": "Premix mineral și vitaminic pentru completarea rației păsărilor. Se încorporează în furajul preparat conform recomandării producătorului.",
+      "hu": "Vitamin- és ásványianyag-premix baromfi takarmányának kiegészítésére. A gyártó ajánlása szerint kell a takarmánykeverékbe bekeverni."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "dc56783a-ea15-4400-9235-049924eb89ce",
+    "slug": "poultry-premix-15",
+    "category": "premix",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Poultry-Premix_HU.png"
+    ],
+    "name": {
+      "ro": "Poultry Premix 1.5%",
+      "hu": "Poultry Premix 1.5%"
+    },
+    "description": {
+      "ro": "Premix mineral pentru păsări, destinat completării hranei în perioadele de creștere și producție.",
+      "hu": "Ásványianyag-premix baromfi számára, a takarmány kiegészítésére növekedési és termelési időszakban."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "105306f5-e27f-4cfb-9395-d337c6c2353c",
+    "slug": "protamino-qqrq",
+    "category": "concentrat",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Protamino_QQRQ_HU.png"
+    ],
+    "name": {
+      "ro": "Protamino QQRQ",
+      "hu": "Protamino QQRQ"
+    },
+    "description": {
+      "ro": "Concentrat pentru găini ouătoare, formulat pentru susținerea producției și a calității ouălor prin aport echilibrat de proteine și nutrienți.",
+      "hu": "Tojótyúkok számára készült koncentrátum, amely kiegyensúlyozott fehérje- és tápanyagellátással támogatja a termelést és a tojásminőséget."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "7a3959c2-7350-4a5e-a1fa-5944ab6c2fe1",
+    "slug": "big-egg",
+    "category": "premix",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/6727-IMG-HU-BigEgg_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Big Egg",
+      "hu": "Big Egg"
+    },
+    "description": {
+      "ro": "Supliment mineral pentru găini ouătoare, pentru completarea rației și susținerea formării cojii ouălor.",
+      "hu": "Ásványi takarmány-kiegészítő tojótyúkoknak, a takarmány kiegészítésére és a tojáshéj képződésének támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "22069910-dc96-4b54-8413-cc99077b75d3",
+    "slug": "broiler-premix-35",
+    "category": "premix",
+    "targetAnimals": [
+      "pasari"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/6741-IMG-HU-Broiler-premix_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Broiler Premix 3.5%",
+      "hu": "Broiler Premix 3.5%"
+    },
+    "description": {
+      "ro": "Premix pentru pui broiler, rațe și gâște, destinat perioadei de creștere și îngrășare.",
+      "hu": "Premix brojlercsirkék, kacsák és libák növekedési és hizlalási időszakára."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "25e6b7c9-b874-44cc-bb21-3e9069c44af3",
+    "slug": "bonni-m-forte",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/4112-IMG-DE-bonni_m_forte_600x600.png"
+    ],
+    "name": {
+      "ro": "Bonni M Forte",
+      "hu": "Bonni M Forte"
+    },
+    "description": {
+      "ro": "Premix microgranulat pentru purcei sugari, destinat completării rației în perioada de alăptare.",
+      "hu": "Mikrogranulált premix szopós malacok számára, a takarmány kiegészítésére a szoptatási időszakban."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "32d77816-dde0-4d3c-a1b9-aeb8d4265407",
+    "slug": "suggi",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/4109-IMG-DE-suggi_600x600.png"
+    ],
+    "name": {
+      "ro": "Suggi",
+      "hu": "Suggi"
+    },
+    "description": {
+      "ro": "Furaj complementar pentru purcei, destinat fazei inițiale de creștere după înțărcare.",
+      "hu": "Kiegészítő takarmány malacoknak, a választás utáni kezdeti növekedési szakaszra."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "8735f717-4de2-4fec-b83b-649c2c77b15b",
+    "slug": "suggi-forte-3",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/4013-IMG-DE-Suggi_Forte_3_600x600px.png"
+    ],
+    "name": {
+      "ro": "Suggi Forte 3",
+      "hu": "Suggi Forte 3"
+    },
+    "description": {
+      "ro": "Premix mineral pentru purcei în faza inițială de creștere, cu dozare conform rețetei de furajare.",
+      "hu": "Ásványianyag-premix malacok kezdeti növekedési szakaszára, a takarmányozási recept szerinti adagolással."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "66b48a71-ce1d-4f42-a5b7-00683fd13a1a",
+    "slug": "ferkelgold",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Speciality_k-400.png"
+    ],
+    "name": {
+      "ro": "Ferkelgold",
+      "hu": "Ferkelgold"
+    },
+    "description": {
+      "ro": "Concentrat pentru purcei înțărcați, cu ingrediente pentru susținerea consumului de furaj, digestiei și creșterii. Ambalajul din ofertă este de 20 kg.",
+      "hu": "Választott malacoknak készült koncentrátum, amely az étvágyat, az emésztést és a növekedést támogató összetevőket tartalmaz. Az ajánlatban szereplő kiszerelés 20 kg."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "9f5f4afb-3b6e-4f15-92b8-b1dbc558cbc7",
+    "slug": "pre-kern-forte-3",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/prekern-forte.png"
+    ],
+    "name": {
+      "ro": "Pre Kern Forte 3",
+      "hu": "Pre Kern Forte 3"
+    },
+    "description": {
+      "ro": "Furaj complementar pentru purcei după înțărcare, conceput pentru susținerea tranziției și a creșterii.",
+      "hu": "Kiegészítő takarmány választás utáni malacoknak, az átállás és a növekedés támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "99c60d03-0025-4711-a1bf-b06384d806ca",
+    "slug": "san-ammat-f",
+    "category": "furaj",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1041-IMG-DE-SanAmmatF_600x600px.png"
+    ],
+    "name": {
+      "ro": "San Ammat F",
+      "hu": "San Ammat F"
+    },
+    "description": {
+      "ro": "Înlocuitor de lapte pentru purcei, pentru completarea alimentației în primele etape de viață.",
+      "hu": "Tejpótló malacok számára, a korai életszakasz takarmányozásának kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "08293f52-a6fd-43f4-8e9a-3af455d31c93",
+    "slug": "aminogold",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Aminogold_k-400.png"
+    ],
+    "name": {
+      "ro": "Aminogold",
+      "hu": "Aminogold"
+    },
+    "description": {
+      "ro": "Furaj mineral vitaminizat pentru porci la îngrășat, destinat susținerii sănătății și rezistenței.",
+      "hu": "Vitaminokkal dúsított ásványi takarmány hízósertéseknek, az egészség és az ellenálló képesség támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "b164cb74-43d4-47bd-a1bf-7eec6e5f8c86",
+    "slug": "aminomast",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Aminomast_HU.png"
+    ],
+    "name": {
+      "ro": "Aminomast",
+      "hu": "Aminomast"
+    },
+    "description": {
+      "ro": "Concentrat de substanțe active pentru porci la îngrășat, folosit ca supliment în rația zilnică.",
+      "hu": "Hatóanyag-koncentrátum hízósertések számára, a napi takarmányadag kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "39e73fb6-89bd-4d66-b4ba-54bb83ef3b72",
+    "slug": "sauengold-lac",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/5103-IMG-DE-Sauengold_Lac_600x600px.png"
+    ],
+    "name": {
+      "ro": "Sauengold Lac",
+      "hu": "Sauengold Lac"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru scroafe în lactație, formulat pentru a susține producția de lapte și alimentația purceilor.",
+      "hu": "Ásványi takarmány laktáló kocáknak, a tejtermelés és a malacok táplálásának támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "2e896b7e-a2f0-4796-b6ad-3a69a46b2ba1",
+    "slug": "sauengold-trag",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/5104-IMG-DE-Sauengold_Trag_600x600px.png"
+    ],
+    "name": {
+      "ro": "Sauengold Trag",
+      "hu": "Sauengold Trag"
+    },
+    "description": {
+      "ro": "Concentrat mineral pentru scroafe gestante și scrofițe, pentru completarea rației în gestație.",
+      "hu": "Ásványi koncentrátum vemhes kocáknak és kocasüldőknek, a vemhesség alatti takarmány kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "d20abbf6-d768-46b1-bd67-8ad7cd5f7706",
+    "slug": "protamino-pregna",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7924-IMG-HU-Protamino_Pregna_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Protamino Pregna",
+      "hu": "Protamino Pregna"
+    },
+    "description": {
+      "ro": "Concentrat pentru scroafe gestante, cu aport de nutrienți pentru o alimentație echilibrată în gestație.",
+      "hu": "Vemhes kocáknak készült koncentrátum, a kiegyensúlyozott vemhességi takarmányozáshoz szükséges tápanyagokkal."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "eb3323af-2bfb-4a0a-a2a9-a8ecd20f0507",
+    "slug": "protamino-matra",
+    "category": "concentrat",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      },
+      {
+        "ro": "5 kg",
+        "hu": "5 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7925-IMG-HU-Protamino_Matra_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Protamino Matra",
+      "hu": "Protamino Matra"
+    },
+    "description": {
+      "ro": "Concentrat pentru scroafe, destinat completării rației și susținerii condiției corporale.",
+      "hu": "Kocák számára készült koncentrátum a takarmány kiegészítésére és a megfelelő kondíció támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "3c609888-1bba-4e5a-b7c5-5a475f1b0792",
+    "slug": "san-energy",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/sanenergy_08-082yyqpt7bst2ny.jpg"
+    ],
+    "name": {
+      "ro": "San Energy",
+      "hu": "San Energy"
+    },
+    "description": {
+      "ro": "Supliment energetic pentru scroafe, utilizat pentru completarea rației în perioadele cu necesar energetic ridicat.",
+      "hu": "Energiakiegészítő kocáknak, a megnövekedett energiaigényű időszakok takarmányának kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "89bcf445-2949-44a6-bb59-4718b2d11eb8",
+    "slug": "susan-lac",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/5127-IMG-DE-SUSan_Lac_600x600.png"
+    ],
+    "name": {
+      "ro": "SUSan Lac",
+      "hu": "SUSan Lac"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru scroafe în lactație, pentru completarea alimentației și susținerea producției.",
+      "hu": "Ásványi takarmány laktáló kocáknak, a takarmány kiegészítésére és a termelés támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "99e941fe-09f3-466a-b73f-5a350b2416ef",
+    "slug": "susan-trag",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/5126-IMG-DE-SUSan_Trag_600x600.png"
+    ],
+    "name": {
+      "ro": "SUSan Trag",
+      "hu": "SUSan Trag"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru scroafe gestante, pentru completarea rației în perioada de gestație.",
+      "hu": "Ásványi takarmány vemhes kocáknak, a vemhesség alatti takarmány kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "89b7eec4-75b4-4cc6-b919-e56c5035f013",
+    "slug": "fasersan-trag",
+    "category": "premix",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/5105-IMG-DE-Fasersan_Trag_600x600px.png"
+    ],
+    "name": {
+      "ro": "Fasersan Trag",
+      "hu": "Fasersan Trag"
+    },
+    "description": {
+      "ro": "Furaj mineral cu fibre pentru scroafe gestante, pentru completarea rației în gestație.",
+      "hu": "Rostot tartalmazó ásványi takarmány vemhes kocáknak, a vemhesség alatti takarmány kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "280e23e6-f06c-4a16-ae0e-e760c30343cc",
+    "slug": "milli-m",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1020-IMG-DE-Milli_M_600x600px.png"
+    ],
+    "name": {
+      "ro": "Milli M",
+      "hu": "Milli M"
+    },
+    "description": {
+      "ro": "Înlocuitor de lapte pentru viței, cu lapte praf degresat, pentru hrănirea vițeilor tineri.",
+      "hu": "Tejpótló borjaknak sovány tejporral, fiatal borjak takarmányozására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "69f00ed3-e872-40b2-82cb-2d9b6bf60e69",
+    "slug": "milsan",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1038-IMG-DE-Milsan_600x600px.png"
+    ],
+    "name": {
+      "ro": "Milsan",
+      "hu": "Milsan"
+    },
+    "description": {
+      "ro": "Înlocuitor de lapte pentru viței, cu ingrediente pentru susținerea digestiei și dezvoltării rumenului.",
+      "hu": "Tejpótló borjaknak, az emésztés és a bendő fejlődését támogató összetevőkkel."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "ebd86986-b319-4340-b209-40a601a9e058",
+    "slug": "meggi-35",
+    "category": "concentrat",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8000-IMG-HU-Meggi-35_HU.png"
+    ],
+    "name": {
+      "ro": "Meggi 35",
+      "hu": "Meggi 35"
+    },
+    "description": {
+      "ro": "Concentrat de start pentru viței, pentru prepararea unui furaj de creștere echilibrat.",
+      "hu": "Borjúindító koncentrátum kiegyensúlyozott növekedési takarmány készítéséhez."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "c0467159-ee5d-4154-90f4-77d48528dd88",
+    "slug": "meggi-10",
+    "category": "concentrat",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/meggi-10.png"
+    ],
+    "name": {
+      "ro": "Meggi 10",
+      "hu": "Meggi 10"
+    },
+    "description": {
+      "ro": "Concentrat pentru viței, recomandat pentru amestecarea în furajul preparat la fermă.",
+      "hu": "Borjúkoncentrátum, a gazdaságban készített takarmánykeverékbe való bekeverésre."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "3afdd217-dae5-4043-b505-7ae6a9285e78",
+    "slug": "sanbull",
+    "category": "premix",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7931-IMG-HU-Sanbull-Sack_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Sanbull",
+      "hu": "Sanbull"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru tauri la îngrășat, pentru completarea rației și susținerea performanței.",
+      "hu": "Ásványi takarmány hízó bikáknak, az adag kiegészítésére és a teljesítmény támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "bd01b598-6cfa-46c8-89a7-67ff690e1ed8",
+    "slug": "bullengold",
+    "category": "premix",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/Bullengold_K-400.png"
+    ],
+    "name": {
+      "ro": "Bullengold",
+      "hu": "Bullengold"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru tauri la îngrășat, destinat rațiilor cu nivel ridicat de performanță.",
+      "hu": "Ásványi takarmány hízó bikáknak, nagy teljesítményű takarmányadagokhoz."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "56bda2bf-0783-486d-9bfa-dbe53c50c609",
+    "slug": "antilaxan",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8027-IMG-DE-Antilaxan_Eimer_600x600.png"
+    ],
+    "name": {
+      "ro": "Antilaxan",
+      "hu": "Antilaxan"
+    },
+    "description": {
+      "ro": "Supliment pentru susținerea consistenței normale a fecalelor la viței.",
+      "hu": "Kiegészítő takarmány borjak normál bélsárállagának támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "9ac85c11-daae-49c0-bb41-3423d5f6d6e1",
+    "slug": "sanolyte",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "2 kg",
+        "hu": "2 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8025-IMG-DE-sanoyte_Eimer_600x600px.png"
+    ],
+    "name": {
+      "ro": "Sanolyte",
+      "hu": "Sanolyte"
+    },
+    "description": {
+      "ro": "Electroliți pentru viței, pentru susținerea echilibrului hidric și electrolitic. Ambalaj: 2 kg.",
+      "hu": "Elektrolit borjaknak a víz- és elektrolit-egyensúly támogatására. Kiszerelés: 2 kg."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "976da28d-de3e-4718-839d-a261fcb5639a",
+    "slug": "cotosan",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "5 pungi x 250 g",
+        "hu": "5 pungi x 250 g"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8024-IMG-DE-cotosan_beutel_600x600.png"
+    ],
+    "name": {
+      "ro": "Cotosan",
+      "hu": "Cotosan"
+    },
+    "description": {
+      "ro": "Produs pentru viței ambalat în 5 pungi a câte 250 g, conform ofertei.",
+      "hu": "Borjaknak készült termék, az ajánlat szerint 5 darab, egyenként 250 g-os tasakban."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "3ad269dd-cfc9-4d89-b428-291f41184f49",
+    "slug": "lattecino",
+    "category": "furaj",
+    "targetAnimals": [
+      "vitei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "10 kg",
+        "hu": "10 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/latteccino_sack.png"
+    ],
+    "name": {
+      "ro": "Lattecino",
+      "hu": "Lattecino"
+    },
+    "description": {
+      "ro": "Înlocuitor de lapte pentru viței, în ambalaj de 10 kg.",
+      "hu": "Tejpótló borjaknak, 10 kg-os kiszerelésben."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "afc6f71f-9288-4cb0-8f75-13b4582819f5",
+    "slug": "camisan",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/2034-IMG-DE-Camisan_600x600.png"
+    ],
+    "name": {
+      "ro": "Camisan",
+      "hu": "Camisan"
+    },
+    "description": {
+      "ro": "Furaj mineral complex pentru vaci de lapte cu producție ridicată.",
+      "hu": "Komplex ásványi takarmány nagy termelésű tejelő teheneknek."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "1d4fe216-ed0c-43b2-8413-434a01cc2334",
+    "slug": "profisan",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/2101-IMG-DE-Profisan_600x600px.png"
+    ],
+    "name": {
+      "ro": "Profisan",
+      "hu": "Profisan"
+    },
+    "description": {
+      "ro": "Furaj mineral pentru vaci de lapte cu producție ridicată, pentru completarea rației.",
+      "hu": "Ásványi takarmány nagy termelésű tejelő teheneknek, az adag kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "413b3b39-1eb8-4346-95c0-1ac7ce878c1b",
+    "slug": "primasan",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/20060-primasan-sack_web.jpg"
+    ],
+    "name": {
+      "ro": "Primasan",
+      "hu": "Primasan"
+    },
+    "description": {
+      "ro": "Furaj mineral complementar pentru tineret bovin și tauri, pentru completarea alimentației.",
+      "hu": "Kiegészítő ásványi takarmány növendék szarvasmarháknak és bikáknak."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "6754465a-97cf-4c82-b0b1-683cdc82b238",
+    "slug": "mipro-m-500",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/2054-IMG-DE-MiproM500_600x600px.png"
+    ],
+    "name": {
+      "ro": "Mipro M 500",
+      "hu": "Mipro M 500"
+    },
+    "description": {
+      "ro": "Furaj mineral complet cu ingrediente funcționale pentru completarea rației vacilor în lactație.",
+      "hu": "Komplett ásványi takarmány funkcionális összetevőkkel laktáló tehenek adagjának kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "0b5f64e0-4428-4f74-bf72-cc2c35ca24d5",
+    "slug": "unipro-xp-complet",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7926-IMG-HU-Unipro-XP-Complete_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Unipro XP Complet",
+      "hu": "Unipro XP Complet"
+    },
+    "description": {
+      "ro": "Furaj mineral complet pentru bovine, destinat completării rației zilnice.",
+      "hu": "Komplett ásványi takarmány szarvasmarháknak a napi adag kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "27a40e57-9510-418e-b202-bf9d05e7dea8",
+    "slug": "kristallheffe",
+    "category": "furaj",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/kristall_hefe-sack.jpg"
+    ],
+    "name": {
+      "ro": "Kristallheffe",
+      "hu": "Kristallheffe"
+    },
+    "description": {
+      "ro": "Supliment furajer pentru bovine, cu drojdie și componente energetice pentru susținerea activității ruminale.",
+      "hu": "Élesztőt és energiát biztosító takarmány-kiegészítő szarvasmarháknak a bendőműködés támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "613bc07c-286e-4406-a63a-a6aac6f36002",
+    "slug": "protamilk",
+    "category": "furaj",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7894-IMG-HU-Protamilk_HU_k-400.png"
+    ],
+    "name": {
+      "ro": "Protamilk",
+      "hu": "Protamilk"
+    },
+    "description": {
+      "ro": "Furaj complementar pentru vaci de lapte, destinat completării rației și susținerii producției.",
+      "hu": "Kiegészítő takarmány tejelő teheneknek az adag kiegészítésére és a termelés támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "5935fef2-e18a-4f54-a879-f1d24890df61",
+    "slug": "fertisan",
+    "category": "premix",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8015-IMG-DE-Fertisan_600x600.png"
+    ],
+    "name": {
+      "ro": "Fertisan",
+      "hu": "Fertisan"
+    },
+    "description": {
+      "ro": "Supliment mineral pentru bovine, pentru completarea rației în perioada de reproducție.",
+      "hu": "Ásványi kiegészítő szarvasmarháknak a takarmányadag kiegészítésére a szaporodási időszakban."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "10551fd1-87ee-4031-8c3c-9e9645562b19",
+    "slug": "leckeimer",
+    "category": "furaj",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/leckeimer-25kg.png"
+    ],
+    "name": {
+      "ro": "Leckeimer",
+      "hu": "Leckeimer"
+    },
+    "description": {
+      "ro": "Găleată de lins pentru bovine, destinată suplimentării libere cu minerale. Ambalaj: 25 kg.",
+      "hu": "Ásványianyag-kiegészítő nyalóvödör szarvasmarháknak. Kiszerelés: 25 kg."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "c0fff31f-1806-4d46-aa62-89f07aa87998",
+    "slug": "sanolac-lamb",
+    "category": "furaj",
+    "targetAnimals": [
+      "miei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1026-IMG-DE-Sanolac_lamb_600x600px.png"
+    ],
+    "name": {
+      "ro": "Sanolac Lamb",
+      "hu": "Sanolac Lamb"
+    },
+    "description": {
+      "ro": "Înlocuitor de lapte pentru miei și iezi, formulat pentru hrănirea tineretului.",
+      "hu": "Tejpótló bárányoknak és gidáknak, fiatal állatok takarmányozására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "37f1362c-dc48-4fe8-9d90-6e2107394d4a",
+    "slug": "protamino-lamb-starter",
+    "category": "concentrat",
+    "targetAnimals": [
+      "miei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1026-IMG-DE-Sanolac_lamb_600x600px.png"
+    ],
+    "name": {
+      "ro": "Protamino Lamb Starter",
+      "hu": "Protamino Lamb Starter"
+    },
+    "description": {
+      "ro": "Concentrat starter pentru miei, administrat alături de lapte pentru a susține dezvoltarea timpurie a rumenului.",
+      "hu": "Bárányindító koncentrátum, tej mellett etetve a bendő korai fejlődésének támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "1a56ba5f-c1d0-4a93-8311-b3dc96970c17",
+    "slug": "protamino-lamb-grower",
+    "category": "concentrat",
+    "targetAnimals": [
+      "miei"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/1026-IMG-DE-Sanolac_lamb_600x600px.png"
+    ],
+    "name": {
+      "ro": "Protamino Lamb Grower",
+      "hu": "Protamino Lamb Grower"
+    },
+    "description": {
+      "ro": "Concentrat pentru creșterea mieilor după înțărcare, destinat susținerii sporului și dezvoltării.",
+      "hu": "Báránynevelő koncentrátum választás után, a gyarapodás és fejlődés támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "20ac5dc2-4ba5-4ee5-b439-ab78f10a7867",
+    "slug": "ovisan",
+    "category": "premix",
+    "targetAnimals": [
+      "oi"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7123-IMG-HU-Ovisan_HU.png"
+    ],
+    "name": {
+      "ro": "Ovisan",
+      "hu": "Ovisan"
+    },
+    "description": {
+      "ro": "Furaj mineral fără cupru pentru oi, destinat completării rației.",
+      "hu": "Rézmentes ásványi takarmány juhoknak az adag kiegészítésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "c522eb1a-d254-4762-b0d7-f605232d2b3b",
+    "slug": "leckschale",
+    "category": "furaj",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "10 kg",
+        "hu": "10 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/leckschale-10kg.jpg"
+    ],
+    "name": {
+      "ro": "Leckschale",
+      "hu": "Leckschale"
+    },
+    "description": {
+      "ro": "Vas de lins pentru bovine, pentru suplimentare minerală la discreție. Ambalaj: 10 kg.",
+      "hu": "Ásványianyag-kiegészítő nyalótál szarvasmarháknak. Kiszerelés: 10 kg."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "54ff3f31-00b1-4ce5-b8ea-867261564f10",
+    "slug": "sanocid",
+    "category": "furaj",
+    "targetAnimals": [
+      "protectie-sanatate"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/SanoCid_2008_05_k-400.png"
+    ],
+    "name": {
+      "ro": "SanoCid",
+      "hu": "SanoCid"
+    },
+    "description": {
+      "ro": "Produs Sano pentru igiena și protecția sănătății în adăposturile animalelor.",
+      "hu": "Sano termék az állattartó helyek higiéniai és egészségvédelmi támogatására."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "0c7aeafe-0866-481f-bc45-823b0c530501",
+    "slug": "sano-san",
+    "category": "furaj",
+    "targetAnimals": [
+      "protectie-sanatate"
+    ],
+    "packageSizes": [
+      {
+        "ro": "25 kg",
+        "hu": "25 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/sanosan.png"
+    ],
+    "name": {
+      "ro": "Sano San",
+      "hu": "Sano San"
+    },
+    "description": {
+      "ro": "Produs de igienă pentru utilizare în spațiile de creștere a animalelor.",
+      "hu": "Higiéniai termék állattartó terekben való használatra."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "57dd4576-97e9-47a9-a50e-40b874e7f654",
+    "slug": "mykosan",
+    "category": "furaj",
+    "targetAnimals": [
+      "protectie-sanatate"
+    ],
+    "packageSizes": [
+      {
+        "ro": "20 kg",
+        "hu": "20 kg"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7365-IMG-DE-mycosan_Sack_600x600.png"
+    ],
+    "name": {
+      "ro": "Mykosan",
+      "hu": "Mykosan"
+    },
+    "description": {
+      "ro": "Supliment pentru gestionarea riscului de micotoxine în hrana animalelor.",
+      "hu": "Takarmány-kiegészítő a mikotoxinok kockázatának kezelésére."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "daf7555c-3676-4df0-adcc-b20c0ca8efd0",
+    "slug": "boli-san-cal",
+    "category": "furaj",
+    "targetAnimals": [
+      "vaci"
+    ],
+    "packageSizes": [
+      {
+        "ro": "10 bucăți",
+        "hu": "10 bucăți"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/7000-IMG-DE-BolisanCalcium_600x600px.png"
+    ],
+    "name": {
+      "ro": "Boli San Cal",
+      "hu": "Boli San Cal"
+    },
+    "description": {
+      "ro": "Bolus cu calciu, vitamina D și beta-caroten pentru bovine; cutia conține 10 bucăți.",
+      "hu": "Kalciumot, D-vitamint és béta-karotint tartalmazó bolusz szarvasmarháknak; a doboz 10 darabot tartalmaz."
+    },
+    "createdAt": "2026-12-27T14:49:35.809Z",
+    "updatedAt": "2026-12-27T14:49:35.809Z"
+  },
+  {
+    "id": "fe3e7abb-2adf-49bc-b8ed-79799933a69f",
+    "slug": "piglobin",
+    "category": "furaj",
+    "targetAnimals": [
+      "porci-scroafe"
+    ],
+    "packageSizes": [
+      {
+        "ro": "100 ml",
+        "hu": "100 ml"
+      }
+    ],
+    "brand": {
+      "ro": "Sano",
+      "hu": "Sano"
+    },
+    "featured": false,
+    "images": [
+      "/images/products/8029-IMG-HU-Piglobin_Flasche-400_HU_.png"
+    ],
+    "name": {
+      "ro": "Piglobin",
+      "hu": "Piglobin"
+    },
+    "description": {
+      "ro": "Supliment lichid pentru purcei, administrat în primele zile de viață. Ambalajul din ofertă este de 100 ml.",
+      "hu": "Folyékony kiegészítő takarmány malacoknak, életük első napjaira. Az ajánlatban szereplő kiszerelés 100 ml."
+    },
+    "createdAt": "2026-12-27T14:49:54.363Z",
+    "updatedAt": "2026-12-27T14:49:54.363Z"
   }
 ]
