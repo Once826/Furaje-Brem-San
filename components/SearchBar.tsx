@@ -102,7 +102,7 @@ export default function SearchBar({
           ) : (
             results.map((result) => (
               <Link
-                key={result.id}
+                key={result.slug}
                 href={`/${locale}/products/${result.slug}`}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-3 border-b border-[var(--color-border)] px-4 py-2 last:border-b-0 hover:bg-[var(--color-background)]"
